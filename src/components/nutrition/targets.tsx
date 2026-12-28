@@ -33,9 +33,9 @@ export function Targets() {
   return (
     <>
       <div className="relative overflow-x-auto" tabIndex={0} role="region" aria-label="Daily targets">
-        <table className="w-full min-w-[34rem] text-left">
-          <thead><tr className="text-sm text-ink-soft"><th className="pb-2 font-normal">Each day</th><th className="pb-2 font-normal">Target <StatusMark status="estimated" /></th><th className="pb-2 font-normal">Sensible range</th><th className="pb-2 font-normal">This week&rsquo;s menu</th></tr></thead>
-          <tbody>{rows.map((r) => <tr key={r[0]} className="border-t border-line"><th scope="row" className="py-3 font-medium">{r[0]}</th><td className="type-data py-3 font-semibold">{r[1]}</td><td className="type-data py-3 text-ink-soft">{r[2]}</td><td className="type-data py-3">{r[3]}</td></tr>)}</tbody>
+        <table className="w-full text-left sm:min-w-[34rem]">
+          <thead><tr className="text-sm text-ink-soft"><th className="pb-2 font-normal">Each day</th><th className="pb-2 font-normal">Target <StatusMark status="estimated" /></th><th className="hidden pb-2 font-normal sm:table-cell">Sensible range</th><th className="pb-2 font-normal">This week&rsquo;s menu</th></tr></thead>
+          <tbody>{rows.map((r) => <tr key={r[0]} className="border-t border-line"><th scope="row" className="py-3 pr-3 font-medium">{r[0]}</th><td className="type-data py-3 pr-3 font-semibold">{r[1]}<span className="block text-sm font-normal text-ink-soft sm:hidden">{r[2]}</span></td><td className="type-data hidden py-3 text-ink-soft sm:table-cell">{r[2]}</td><td className="type-data py-3">{r[3]}</td></tr>)}</tbody>
         </table>
       </div>
       <p className="mt-4 max-w-[42rem]">{REASONS[e.reason]} {m.protein.mid - a.protein > 8 && "The menu stops short of the protein target; an extra serving from the swaps below closes the gap."}</p>

@@ -16,8 +16,8 @@ export function ProcessPlayer({ advice }: { advice: Record<string, React.ReactNo
   const [id, setId] = useState(PROCESSES[0].id), [open, setOpen] = useState(false), process = PROCESSES.find((p) => p.id === id)!;
   return (
     <div>
-      <div role="group" aria-label="Choose a process" className="flex flex-wrap gap-2">
-        {PROCESSES.map((p) => <button key={p.id} type="button" aria-pressed={p.id === id} onClick={() => setId(p.id)} className={cx("min-h-11 rounded-md px-4 text-sm font-medium", p.id === id ? "bg-forest text-ivory" : "bg-shade text-ink-soft hover:text-ink")}>{p.name}</button>)}
+      <div role="group" aria-label="Choose a process" className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+        {PROCESSES.map((p) => <button key={p.id} type="button" aria-pressed={p.id === id} onClick={() => setId(p.id)} className={cx("min-h-11 rounded-md px-3 py-1.5 text-sm font-medium", p.id === id ? "bg-forest text-ivory" : "bg-shade text-ink-soft hover:text-ink")}>{p.name}</button>)}
       </div>
       <Player key={id} process={process} open={open} onOpen={() => setOpen(true)} />
       <div className="mt-8">{advice[process.claim]}</div>
@@ -55,7 +55,7 @@ function Player({ process, open, onOpen }: { process: Process; open: boolean; on
   const plain = <p className="text-ink-soft">The steps beside this say the same in words.</p>;
 
   return (
-    <div className="mt-6 grid gap-x-10 gap-y-6 lg:grid-cols-[minmax(0,1fr)_22rem]">
+    <div className="mt-6 grid gap-x-10 gap-y-6 xl:grid-cols-[minmax(0,1fr)_22rem]">
       <div className="min-w-0">
         <div className="-mx-5 h-72 sm:mx-0 sm:h-[24rem] lg:h-[28rem]">
           {open ? <ProcessScene process={process} clock={clock} fallback={plain} /> : (

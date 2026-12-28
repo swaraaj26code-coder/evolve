@@ -62,9 +62,9 @@ function Bench({ view, asked }: { view: PlanView; asked: string | null }) {
 
   return (
     <>
-      <div className="grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,25rem)]">
+      <div className="grid gap-x-10 gap-y-8 xl:grid-cols-[minmax(0,1fr)_minmax(0,25rem)]">
         <div className="min-w-0">
-          <div className="-mx-5 h-[min(24rem,52svh)] sm:mx-0 lg:h-[min(36rem,calc(100dvh-16rem))]">
+          <div className="-mx-5 h-[min(24rem,52svh)] sm:mx-0 lg:h-[min(30rem,calc(100dvh-16rem))]">
             {items.length > 0 ? <ThaliScene items={items} chosen={chosen} onPick={setChosen} fallback={list} /> : <div className="px-5 sm:px-0"><EmptyState title="An empty plate">Add a food to begin, or open one of today&rsquo;s meals.</EmptyState></div>}
           </div>
           <p className="mt-2 text-sm text-ink-soft">The plate is an illustration. Portions grow with the weight you enter, but only the weights count. Press a food to see its record.</p>
@@ -226,7 +226,7 @@ function Compare({ a, b, numbers }: { a: { name: string; meal: BuiltMeal }; b: {
   const cell = (m: BuiltMeal, k: NutrientKey) => `${m.gaps[k] ? "≥ " : ""}${num(m.nutrition[k])} ${NUTRIENT_UNIT[k]}`;
   return (
     <div className="mt-6 overflow-x-auto" tabIndex={0} role="region" aria-label="Comparison">
-      <table className="w-full max-w-3xl min-w-[26rem] text-left">
+      <table className="w-full max-w-3xl text-left sm:min-w-[26rem]">
         <thead className="align-bottom text-sm"><tr><th className="pb-2 font-normal text-ink-soft">Nutrient</th><th className="w-[28%] pr-3 pb-2 font-medium">{a.name}</th><th className="w-[28%] pr-3 pb-2 font-medium">{b.name}</th><th className="pb-2 text-right font-normal text-ink-soft">Difference</th></tr></thead>
         <tbody>
           {rows.map(([k, label]) => {

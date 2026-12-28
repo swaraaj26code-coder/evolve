@@ -90,7 +90,7 @@ export function TodayView() {
         <DayCurve city={profile.city.value} date={today} now={minutes} events={events} wake={times.wake} bed={times.bed} />
       </div>
 
-      <div className="mt-12 grid grid-cols-[minmax(0,1fr)] gap-x-14 gap-y-12 lg:grid-cols-[minmax(0,1fr)_18.5rem]">
+      <div className="mt-12 grid grid-cols-[minmax(0,1fr)] gap-x-14 gap-y-12 xl:grid-cols-[minmax(0,1fr)_18.5rem]">
         <div className="space-y-12">
           <section aria-labelledby="day-title">
             <h2 id="day-title" className="type-heading mb-3">

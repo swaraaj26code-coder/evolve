@@ -31,7 +31,7 @@ export default async function ExercisePage({ params }: PageProps<"/training/exer
       <p className="mb-4 text-sm"><Link className="link" href="/training#library">All exercises</Link></p>
       <PageHeader title={e.name}><p>{PATTERN_LABEL[e.pattern]}</p></PageHeader>
       <div className="mb-14"><Studio key={slug} exercise={e} steps={d.steps} /></div>
-      <div className="grid gap-x-14 lg:grid-cols-[minmax(0,1fr)_20rem]">
+      <div className="grid gap-x-14 xl:grid-cols-[minmax(0,1fr)_20rem]">
         <div>
           <Section title="How to do it" lead={d.setup}>
             <ol className="list-decimal space-y-2 pl-5">{d.steps.map((s) => <li key={s}>{s}</li>)}</ol>

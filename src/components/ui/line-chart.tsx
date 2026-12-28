@@ -23,7 +23,7 @@ export function LineChart({ points, unit, label, digits = 0 }: { points: Point[]
         <text x={L} y={H - 6} fontSize="14" fill="var(--color-ink-soft)">{shortDate(points[0].date)}</text>
         <text x={x(last)} y={H - 6} fontSize="14" textAnchor="end" fill="var(--color-ink-soft)">{shortDate(points[last].date)}</text>
       </svg>
-      <table className="sr-only"><caption>{label}</caption><tbody>{points.map((p, i) => <tr key={i}><th scope="row">{shortDate(p.date)}</th><td>{p.value.toFixed(digits)} {unit}</td></tr>)}</tbody></table>
+      <div className="sr-only"><table><caption>{label}</caption><tbody>{points.map((p, i) => <tr key={i}><th scope="row">{shortDate(p.date)}</th><td>{p.value.toFixed(digits)} {unit}</td></tr>)}</tbody></table></div>
     </figure>
   );
 }

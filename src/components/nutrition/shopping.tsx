@@ -38,12 +38,12 @@ export function Shopping() {
               const cost = costOf(id, g, own);
               const egg = id.startsWith("egg");
               return (
-                <li key={id} className="grid grid-cols-[minmax(0,1fr)_6.5rem] items-center gap-x-4 gap-y-1 border-b border-line py-2.5 sm:grid-cols-[minmax(0,1fr)_9rem_5rem_9rem]">
+                <li key={id} className="grid grid-cols-[minmax(0,1fr)_8.75rem] items-center gap-x-4 gap-y-1 border-b border-line py-2.5 sm:grid-cols-[minmax(0,1fr)_9rem_5rem_9rem]">
                   <label className="flex items-center gap-3"><input type="checkbox" className="size-5 accent-forest" /><span>{food.name} <span lang="mr" className="ml-1 text-sm text-ink-soft">{food.mr}</span></span></label>
                   <span className="type-data text-right">{amount(id, g)}</span>
                   <span className="type-data pl-8 text-sm text-ink-soft sm:pl-0 sm:text-right">{cost === null ? "No price" : `₹${Math.round(cost)}`}</span>
                   {egg ? <span /> : (
-                    <label className="flex items-center justify-end gap-1.5 text-sm text-ink-soft">₹
+                    <label className="flex items-center justify-end gap-1.5 text-sm whitespace-nowrap text-ink-soft">₹
                       <input type="number" min={0} inputMode="decimal" aria-label={`Your price for ${food.name}, rupees a kilogram`} placeholder={PRICES[id] ? String(Math.round(PRICES[id].perKg)) : "yours"} value={own[id] ?? ""} onChange={(e) => setPrice(id, e.target.value === "" ? undefined : Math.max(0, Number(e.target.value)))} className="nums min-h-10 w-20 rounded-md border border-control bg-paper px-2 text-ink" />
                       a kg
                     </label>

@@ -25,7 +25,8 @@ function groupCallouts(): Callout[] {
 function partCallouts(id: MuscleId): Callout[] {
   return ANATOMY_PARTS.filter((p) => p.group === id && p.side === "L").map((p) => {
     const a = (LANDMARKS[id].turn * Math.PI) / 180;
-    return { key: p.name, text: p.name, spots: spots(p.at, [Math.sin(a), 0, Math.cos(a)]) };
+    // The panel names the muscle, so the label only needs the part.
+    return { key: p.name, text: p.name.replace(/^.+, (.)/, (_, first: string) => first.toUpperCase()), spots: spots(p.at, [Math.sin(a), 0, Math.cos(a)]) };
   });
 }
 
@@ -45,10 +46,10 @@ export interface BodySceneProps {
   labels: boolean;
   onPick: (muscle: MuscleId | null) => void;
   fallback: ReactNode;
-  overlay?: ReactNode;
+  footer?: ReactNode;
 }
 
-export default function BodyScene({ layer, chosen, view, coverage, labels, onPick, fallback, overlay }: BodySceneProps) {
+export default function BodyScene({ layer, chosen, view, coverage, labels, onPick, fallback, footer }: BodySceneProps) {
   const rig = useMemo(() => createRig(), []), small = useSmallDevice(), root = useRef<HTMLDivElement>(null);
   const states = useMemo(() => {
     if (!coverage) return exploreStates(layer, chosen);
@@ -58,7 +59,8 @@ export default function BodyScene({ layer, chosen, view, coverage, labels, onPic
   const callouts = useMemo(() => (!labels ? [] : chosen ? partCallouts(chosen) : layer === "skeleton" ? boneCallouts() : groupCallouts()), [labels, chosen, layer]);
   return (
     <Stage className="relative h-full" view={view} label="A 3D reference figure. Everything it shows is also in the list of muscles and the details beside it." loading="Loading the 3D figure" fallback={fallback}
-      overlay={<>{callouts.length > 0 && <CalloutLayer items={callouts} layer={root} onPick={chosen || layer === "skeleton" ? undefined : (key) => onPick(key as MuscleId)} />}{overlay}</>}>
+      footer={footer}
+      overlay={callouts.length > 0 && <CalloutLayer items={callouts} layer={root} onPick={chosen || layer === "skeleton" ? undefined : (key) => onPick(key as MuscleId)} />}>
       <Figure rig={rig} states={states} layer={layer} shadows={!small} onPick={(i) => onPick(i === null ? null : ANATOMY_PARTS[i].group)} />
       <Callouts items={callouts} layer={root} perSide={small ? 6 : 9} />
     </Stage>

@@ -30,15 +30,15 @@ function Dot({ state }: { state: "done" | "planned" | "missed" | "rest" }) {
 export function WeekStrip({ plan, days, today, startedOn }: { plan: Plan; days: Record<string, DayLog>; today: string; startedOn: string | null }) {
   const dates = weekOf(today);
   const row = "border-t border-line";
-  const head = "py-2.5 pr-3 text-left text-sm font-medium";
+  const head = "py-2.5 pr-2 text-left text-sm font-medium";
 
   return (
     <div className="relative overflow-x-auto" tabIndex={0} role="region" aria-label="This week at a glance">
-      <table className="w-full min-w-[30rem] table-fixed text-center">
+      <table className="w-full min-w-[19rem] table-fixed text-center">
         <caption className="sr-only">Training, protein and sleep for each day of this week</caption>
         <thead>
           <tr>
-            <th scope="col" className="w-[24%]">
+            <th scope="col" className="w-[25%]">
               <span className="sr-only">Measure</span>
             </th>
             {dates.map((date, i) => (
@@ -75,7 +75,7 @@ export function WeekStrip({ plan, days, today, startedOn }: { plan: Plan; days: 
               const done = days[date]?.done ?? [];
               const grams = plan.menu[i].meals.filter((_, m) => done.includes(SLOTS[m])).reduce((sum, meal) => sum + meal.nutrition.protein, 0);
               return (
-                <td key={date} className="type-data text-sm">
+                <td key={date} className="type-data text-xs sm:text-sm">
                   {grams > 0 ? `${Math.round(grams)} g` : <span className="text-ink-faint">{date > today ? "" : "0 g"}</span>}
                 </td>
               );
@@ -88,7 +88,7 @@ export function WeekStrip({ plan, days, today, startedOn }: { plan: Plan; days: 
             {dates.map((date) => {
               const hours = days[date]?.sleepHours;
               return (
-                <td key={date} className="type-data text-sm">
+                <td key={date} className="type-data text-xs sm:text-sm">
                   {hours !== undefined ? `${hours} h` : <span className="text-ink-faint">{date > today ? "" : <span title="Not entered">–</span>}</span>}
                 </td>
               );

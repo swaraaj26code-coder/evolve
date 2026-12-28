@@ -20,11 +20,13 @@ export default function ThaliScene({ items, chosen, onPick, fallback }: { items:
       spots: [{ at: [places[i].x, 0.09, places[i].z] as [number, number, number], facing: [0, 1, 0] as [number, number, number] }],
     }));
   }, [servings]);
+  // A small plate cannot hold every label, so only the chosen food is named there.
+  const shown = useMemo(() => (small ? labels.filter((l) => l.key === String(chosen)) : labels), [small, labels, chosen]);
   return (
     <Stage className="relative h-full" view={VIEW} limits={[1.1, 3.4]} floorRadius={1.25} loading="Setting the plate" fallback={fallback} label="An illustration of the meal on a steel plate. Every ingredient and weight is listed beside it."
-      overlay={<CalloutLayer items={labels} layer={root} onPick={(key) => onPick(Number(key))} />}>
+      overlay={<CalloutLayer items={shown} layer={root} onPick={(key) => onPick(Number(key))} />}>
       <Thali items={servings} chosen={chosen} onPick={onPick} />
-      <Callouts items={labels} layer={root} perSide={small ? 5 : 8} />
+      <Callouts items={shown} layer={root} perSide={8} />
     </Stage>
   );
 }

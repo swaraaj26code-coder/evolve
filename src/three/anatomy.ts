@@ -26,7 +26,7 @@ let pending: Promise<AnatomyGeometry> | null = null;
 export function loadAnatomy(): Promise<AnatomyGeometry> {
   pending ??= (async () => {
     const [{ GLTFLoader }, { MeshoptDecoder }] = await Promise.all([import("three/addons/loaders/GLTFLoader.js"), import("three/addons/libs/meshopt_decoder.module.js")]);
-    const gltf = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync("/models/anatomy.glb");
+    const gltf = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(`/models/anatomy.glb?v=${process.env.MODEL_VERSION}`);
     const get = (name: string) => {
       const geometry = (gltf.scene.getObjectByName(name) as Mesh).geometry;
       const packed = geometry.getAttribute("position"), position = new Float32Array(packed.count * 3);

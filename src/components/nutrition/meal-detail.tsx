@@ -27,7 +27,7 @@ export function MealDetail({ id }: { id: string }) {
   const others = meal.part === "none" ? [] : acceptedSources(view.profile).filter((s) => s !== c.part?.source);
   const f = (x: number) => (x < 10 ? x.toFixed(1) : Math.round(x).toLocaleString("en-IN"));
   return (
-    <div className="grid gap-x-14 gap-y-10 lg:grid-cols-[minmax(0,1fr)_19rem]">
+    <div className="grid gap-x-14 gap-y-10 xl:grid-cols-[minmax(0,1fr)_19rem]">
       <section>
         <h2 className="type-heading">Ingredients</h2>
         <p className="mt-1 text-sm text-ink-soft">Your portion on {WEEKDAYS[day]}. Raw, trimmed weights. Cooked weights are kitchen estimates.</p>

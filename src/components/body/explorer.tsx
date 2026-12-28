@@ -24,7 +24,7 @@ const BodyScene = dynamic(() => import("./body-scene"), { ssr: false, loading: W
 const WHOLE = { tilt: 3, distance: 3.45, aim: 0.88, width: 1.15 };
 const SIDES = { front: 12, side: 90, back: 192 } as const;
 type Side = keyof typeof SIDES;
-const TOOL = "min-h-10 rounded-sm bg-paper px-3 text-sm font-medium shadow-[0_0_0_1px_var(--color-line-strong)] hover:text-forest";
+const TOOL = "min-h-10 rounded-sm bg-paper px-2.5 sm:px-3 text-sm font-medium shadow-[0_0_0_1px_var(--color-line-strong)] hover:text-forest";
 
 /** Camera height for each group: roughly head to foot. */
 const HEIGHT: Partial<Record<MuscleId, number>> = { neck: 1.4, calves: 0.42, tibialis: 0.42, quads: 0.65, hamstrings: 0.65, adductors: 0.7, glutes: 0.85, "glute-med": 0.92, "hip-flexors": 0.85, forearms: 1.0, abs: 1.05, obliques: 1.08, erectors: 1.12 };
@@ -52,16 +52,16 @@ export function BodyExplorer({ front, back }: { front: ReactNode; back: ReactNod
   const flat = <FlatBody front={front} back={back} chosen={chosen} colors={colors} onPick={(m) => pick(m)} />;
 
   return (
-    <div className="grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_21rem] xl:grid-cols-[minmax(0,1fr)_23rem]">
+    <div className="grid gap-x-10 gap-y-8 xl:grid-cols-[minmax(0,1fr)_23rem]">
       <div className="min-w-0">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+        <div className="mb-3 grid gap-2 sm:flex sm:flex-wrap sm:items-center sm:justify-between [&_button]:grow">
           <Segmented label="What the colours show" value={mode} onValue={setMode} options={[{ value: "anatomy", label: "Anatomy" }, { value: "records", label: "My training" }]} />
           <Segmented label="Layer" value={layer} onValue={setLayer} options={[{ value: "surface", label: "Surface" }, { value: "deep", label: "Deep" }, { value: "skeleton", label: "Skeleton" }]} />
         </div>
         <div className="-mx-5 h-[min(34rem,72svh)] sm:mx-0 lg:h-[min(46rem,calc(100dvh-18rem))]">
           <BodyScene layer={layer} chosen={chosen} view={view} coverage={mode === "records" ? cover : null} labels={labels} onPick={(m) => pick(m, false)} fallback={flat}
-            overlay={
-              <div className="absolute inset-x-0 bottom-1 flex flex-wrap justify-center gap-1.5 px-2">
+            footer={
+              <div className="flex flex-wrap justify-center gap-1.5 px-2 pt-3 pb-px">
                 {(Object.keys(SIDES) as Side[]).map((s) => <button key={s} type="button" className={cx(TOOL, "capitalize")} onClick={() => look(s)}>{s}</button>)}
                 <button type="button" className={TOOL} onClick={() => { pick(null); look("front"); }}>Reset</button>
                 <button type="button" className={TOOL} aria-pressed={labels} onClick={() => setLabels((on) => !on)}>{labels ? "Hide labels" : "Show labels"}</button>

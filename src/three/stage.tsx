@@ -146,11 +146,14 @@ export interface StageProps {
   limits?: [number, number];
   floor?: number | null;
   floorRadius?: number;
+  /** Drawn over the picture. */
   overlay?: ReactNode;
+  /** Controls under the picture. Not shown with the fallback. */
+  footer?: ReactNode;
 }
 
 /** The one place a WebGL canvas is created. It draws only when something changes, and always has a way out. */
-export function Stage({ view, label, fallback, loading, children, className, limits = [0.9, 5.2], floor = 0, floorRadius, overlay }: StageProps) {
+export function Stage({ view, label, fallback, loading, children, className, limits = [0.9, 5.2], floor = 0, floorRadius, overlay, footer }: StageProps) {
   const reduced = useReducedMotion(), small = useSmallDevice();
   const [lost, setLost] = useState(false), [attempt, setAttempt] = useState(0);
 
@@ -171,18 +174,23 @@ export function Stage({ view, label, fallback, loading, children, className, lim
 
   return (
     <Boundary key={attempt} fallback={(retry) => plain("The 3D model could not be loaded.", () => { retry(); again(); })}>
-      <div className={className} role="img" aria-label={label}>
-        <Suspense fallback={<Placeholder text={loading} />}>
-          <Canvas key={small ? "small" : "large"} frameloop="demand" dpr={[1, small ? 1.6 : 2]} shadows={small ? false : { type: PCFShadowMap }} camera={{ fov: 32, near: 0.05, far: 30, position: [0, 0, 0] }}
-            gl={{ antialias: true, alpha: true, toneMapping: CustomToneMapping, toneMappingExposure: 1, powerPreference: "default" }}>
-            <ContextWatch onLost={() => setLost(true)} />
-            <CameraRig view={view} reduced={reduced} limits={limits} />
-            <Lights shadows={!small} />
-            {floor !== null && <Floor shadows={!small} y={floor} radius={floorRadius} />}
-            {children}
-          </Canvas>
-        </Suspense>
-        {overlay}
+      <div className={className}>
+        <div className="flex h-full flex-col">
+          <div className="relative min-h-0 grow" role="img" aria-label={label}>
+            <Suspense fallback={<Placeholder text={loading} />}>
+              <Canvas key={small ? "small" : "large"} frameloop="demand" dpr={[1, small ? 1.6 : 2]} shadows={small ? false : { type: PCFShadowMap }} camera={{ fov: 32, near: 0.05, far: 30, position: [0, 0, 0] }}
+                gl={{ antialias: true, alpha: true, toneMapping: CustomToneMapping, toneMappingExposure: 1, powerPreference: "default" }}>
+                <ContextWatch onLost={() => setLost(true)} />
+                <CameraRig view={view} reduced={reduced} limits={limits} />
+                <Lights shadows={!small} />
+                {floor !== null && <Floor shadows={!small} y={floor} radius={floorRadius} />}
+                {children}
+              </Canvas>
+            </Suspense>
+            {overlay}
+          </div>
+          {footer}
+        </div>
       </div>
     </Boundary>
   );

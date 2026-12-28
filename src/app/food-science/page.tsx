@@ -27,7 +27,7 @@ export default function FoodSciencePage() {
               {list.map((i) => (
                 <li key={i.id} id={i.id} className="scroll-mt-24 border-t border-line py-6 first:border-0 first:pt-0">
                   <h3 className="type-subheading">{i.foodA} with {lower(i.foodB)}</h3>
-                  <div className="mt-2 grid gap-x-10 gap-y-3 lg:grid-cols-[minmax(0,1fr)_20rem]">
+                  <div className="mt-2 grid gap-x-10 gap-y-3 xl:grid-cols-[minmax(0,1fr)_20rem]">
                     <div className="max-w-[42rem]">
                       <p className="text-lg">{i.recommendation}</p>
                       <p className="mt-2 text-ink-soft">{i.effect}</p>

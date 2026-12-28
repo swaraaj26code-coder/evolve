@@ -34,10 +34,10 @@ export function ProfileView() {
   return (
     <div className="grid gap-x-14 gap-y-10 md:grid-cols-2">
       {groups.map(([title, step, rows]) => (
-        <section key={step}>
+        <section key={step} className="@container">
           <div className="flex items-baseline justify-between"><h2 className="type-heading">{title}</h2><Link className="link text-sm" href={`/start?step=${step}`}>Edit<span className="sr-only"> {title.toLowerCase()}</span></Link></div>
           <dl className="mt-3 border-t border-line">
-            {rows.map(([k, r, text]) => <div key={k} className="grid grid-cols-[8.5rem_1fr_auto] items-baseline gap-3 border-b border-line py-2.5"><dt className="text-ink-soft">{k}</dt><dd className="first-letter:uppercase">{text}</dd><dd className="text-sm text-ink-soft"><StatusMark status={ORIGIN[r.origin][0]} label={ORIGIN[r.origin][1]} text /></dd></div>)}
+            {rows.map(([k, r, text]) => <div key={k} className="grid grid-cols-[8rem_minmax(0,1fr)] items-baseline gap-x-3 gap-y-0.5 border-b border-line py-2.5 @md:grid-cols-[8.5rem_minmax(0,1fr)_auto]"><dt className="text-ink-soft">{k}</dt><dd className="first-letter:uppercase">{text}</dd><dd className="col-start-2 text-sm text-ink-soft @md:col-start-auto"><StatusMark status={ORIGIN[r.origin][0]} label={ORIGIN[r.origin][1]} text /></dd></div>)}
           </dl>
         </section>
       ))}

@@ -63,7 +63,7 @@ export function JourneyRecord() {
         </p>
       </div>
 
-      <div className="grid gap-x-12 gap-y-10 lg:grid-cols-2">
+      <div className="grid gap-x-12 gap-y-10 xl:grid-cols-2">
         <section>
           <h3 className="type-subheading mb-3">Sets each week</h3>
           {recent.some((r) => r.sets > 0) ? <TrendChart label="Sets recorded each programme week" axis="Week" from={0} points={recent.map((r) => ({ x: `${r.week}`, sets: r.sets }))} series={[{ key: "sets", name: "Sets recorded", color: "var(--color-leaf)", kind: "bar" }]} /> : <p className="text-ink-soft">No sets recorded yet.</p>}

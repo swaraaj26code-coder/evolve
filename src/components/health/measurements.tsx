@@ -5,6 +5,7 @@ import { StatusMark } from "@/components/evidence/status-mark";
 import { Button } from "@/components/ui/button";
 import { CheckField, NumberField, SelectField } from "@/components/ui/field";
 import { EmptyState, Loading } from "@/components/ui/states";
+import { cx } from "@/components/ui/cx";
 import { TrendChart } from "@/components/ui/trend-chart";
 import { METRIC_BY_ID, METRICS, type Metric, type MetricGroup, type MetricId } from "@/data/metrics";
 import { bmi } from "@/domain/energy";
@@ -59,9 +60,9 @@ export function Measurements() {
     <div className="space-y-12">
       {rows.length === 0 ? <EmptyState title="Nothing recorded yet">Anything you add below, or on the morning check-in, appears here with its date and where it came from.</EmptyState> : (
         <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Newest value of each measure">
-          <table className="w-full min-w-[44rem] text-left">
-            <thead className="text-sm text-ink-soft"><tr>{["Measure", "Newest value", "Date", "Source", "Method", "Checked"].map((h) => <th key={h} className="pr-4 pb-2 font-normal">{h}</th>)}</tr></thead>
-            <tbody>{rows.map((r) => <tr key={r.label} className="border-t border-line"><th scope="row" className="py-2.5 pr-4 font-medium">{r.href ? <a className="link" href={r.href}>{r.label}</a> : r.label}</th><td className="nums pr-4 font-semibold">{r.value}</td><td className="nums pr-4 text-sm">{r.date}</td><td className="pr-4 text-sm">{r.source}</td><td className="pr-4 text-sm">{r.method}</td><td className="text-sm text-ink-soft">{r.checked}</td></tr>)}</tbody>
+          <table className="w-full text-left md:min-w-[44rem]">
+            <thead className="text-sm text-ink-soft"><tr>{["Measure", "Newest value", "Date", "Source", "Method", "Checked"].map((h, i) => <th key={h} className={cx("pr-4 pb-2 font-normal", i > 1 && "hidden md:table-cell")}>{h}</th>)}</tr></thead>
+            <tbody>{rows.map((r) => <tr key={r.label} className="border-t border-line"><th scope="row" className="py-2.5 pr-4 font-medium">{r.href ? <a className="link" href={r.href}>{r.label}</a> : r.label}<span className="block text-sm font-normal text-ink-soft md:hidden">{[r.date, r.source, r.method, r.checked].join(" · ")}</span></th><td className="nums pr-4 align-top pt-2.5 font-semibold md:align-middle md:pt-0">{r.value}</td><td className="nums hidden pr-4 text-sm md:table-cell">{r.date}</td><td className="hidden pr-4 text-sm md:table-cell">{r.source}</td><td className="hidden pr-4 text-sm md:table-cell">{r.method}</td><td className="hidden text-sm text-ink-soft md:table-cell">{r.checked}</td></tr>)}</tbody>
           </table>
         </div>
       )}

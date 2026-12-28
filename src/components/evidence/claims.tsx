@@ -10,7 +10,7 @@ export function Claims({ ids }: { ids: string[] }): ReactNode {
   return (
     <ul>
       {claims.map((c) => (
-        <li key={c.id} id={c.id} className="grid gap-x-10 gap-y-3 border-t border-line py-6 first:border-0 first:pt-0 lg:grid-cols-[minmax(0,1fr)_20rem]">
+        <li key={c.id} id={c.id} className="grid gap-x-10 gap-y-3 border-t border-line py-6 first:border-0 first:pt-0 xl:grid-cols-[minmax(0,1fr)_20rem]">
           <div className="max-w-[42rem]">
             <p className="text-lg">{c.practice}</p>
             <p className="mt-2 text-ink-soft">{c.claim}</p>

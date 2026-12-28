@@ -36,16 +36,16 @@ function Log({ id, view }: { id: string; view: NonNullable<ReturnType<typeof use
       <p className="mb-8 max-w-[42rem] text-ink-soft">
         About {sessionMinutes(session)} minutes. Warm up with five easy minutes and one or two light sets of the first big exercise. Stop each set with about {plan.phase.rir} repetitions in reserve.
       </p>
-      <ol className="border-t border-line">
+      <ol className="max-w-2xl border-t border-line">
         {session.exercises.map((item) => {
           const e = inPhase(EXERCISE_BY_SLUG[item.slug], plan.phase);
           const sets = log?.sets[item.slug] ?? [];
           const advice = nextTarget(e, earlier.find((s) => s.sets[item.slug]?.length)?.sets[item.slug], plan.phase.rir);
           return (
             <li key={item.slug} className="border-b border-line py-6">
-              <div className="flex flex-wrap items-baseline justify-between gap-x-6">
+              <div>
                 <h2 className="type-subheading"><Link className="link" href={`/training/exercises/${e.slug}`}>{e.name}</Link></h2>
-                <p className="type-data text-ink-soft">{item.sets} sets of {e.reps.join(" to ")}{e.unit === "reps" ? "" : ` ${e.unit}`}{e.perSide ? " each side" : ""}, rest {e.restSeconds} s</p>
+                <p className="type-data mt-0.5 text-ink-soft">{item.sets} sets of {e.reps.join(" to ")}{e.unit === "reps" ? "" : ` ${e.unit}`}{e.perSide ? " each side" : ""}, rest {e.restSeconds} s</p>
               </div>
               <p className="mt-1 max-w-[42rem] text-sm">{advice.text}</p>
               <button type="button" className="link min-h-10 text-sm" aria-expanded={shown === e.slug} onClick={() => setShown(shown === e.slug ? null : e.slug)}>{shown === e.slug ? "Hide the movement" : "Show the movement"}</button>
