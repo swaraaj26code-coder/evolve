@@ -45,6 +45,8 @@ export function SiteNav() {
   const tabs = TAB_HREFS.map((href) => all.find((item) => item.href === href)!);
   const inMore = !tabs.some((tab) => isCurrent(pathname, tab.href));
 
+  // The landing page has its own header.
+  if (pathname === "/welcome") return null;
   return (
     <>
       {/* Desktop rail */}
