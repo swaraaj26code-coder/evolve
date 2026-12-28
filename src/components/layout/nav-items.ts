@@ -8,7 +8,7 @@ export interface NavItem {
 /** Grouped by how often they are opened: daily, practice, evidence, you. */
 export const NAV_GROUPS: NavItem[][] = [
   [
-    { href: "/", label: "Today" },
+    { href: "/today", label: "Today" },
     { href: "/body", label: "Body" },
     { href: "/roadmap", label: "Journey" },
   ],
@@ -27,10 +27,10 @@ export const NAV_GROUPS: NavItem[][] = [
   [{ href: "/profile", label: "Profile" }],
 ];
 
-export const TAB_HREFS = ["/", "/body", "/training", "/nutrition"] as const;
+export const TAB_HREFS = ["/today", "/body", "/training", "/nutrition"] as const;
 
 export function isCurrent(pathname: string, href: string): boolean {
-  if (href === "/") return pathname === "/" || pathname === "/week";
+  if (href === "/today") return pathname === "/today" || pathname === "/week";
   if (href === "/nutrition" && pathname.startsWith("/nutrition/lab")) return false;
   return pathname === href || pathname.startsWith(`${href}/`);
 }

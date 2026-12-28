@@ -97,7 +97,7 @@ function BaselineForm({ initial, hasPressure }: { initial: Answers; hasPressure:
           onBack={() => go(STEPS.length - 1)}
           onFinish={() => {
             finishBaseline(answers, isoDate(new Date()));
-            router.push("/");
+            router.push("/today");
           }}
         />
       ) : (

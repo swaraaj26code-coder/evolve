@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <>
       <PageHeader title="There is no page here"><p>The link may be old or mistyped.</p></PageHeader>
-      <ButtonLink href="/">Go to Today</ButtonLink>
+      <ButtonLink href="/today">Go to Today</ButtonLink>
     </>
   );
 }

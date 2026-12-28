@@ -19,7 +19,7 @@ export function Mark({ className }: { className?: string }) {
 
 export function Wordmark() {
   return (
-    <Link href="/" className="inline-flex items-center gap-2.5 rounded-sm text-ink" aria-label="Evolve, today">
+    <Link href="/" className="inline-flex items-center gap-2.5 rounded-sm text-ink" aria-label="Evolve, home">
       <Mark className="h-6 w-8" />
       <span className="text-[1.375rem] leading-none font-semibold [font-stretch:118%] tracking-[-0.015em]">Evolve</span>
     </Link>

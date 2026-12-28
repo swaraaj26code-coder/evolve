@@ -12,7 +12,7 @@ export default function WeekPage() {
         title="This week"
         actions={
           <>
-            <ButtonLink href="/" look="secondary" size="sm">Day view</ButtonLink>
+            <ButtonLink href="/today" look="secondary" size="sm">Day view</ButtonLink>
             <ButtonLink href="/nutrition/shopping" look="secondary" size="sm">Shopping list</ButtonLink>
           </>
         }

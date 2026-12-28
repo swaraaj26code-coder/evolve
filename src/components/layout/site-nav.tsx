@@ -8,7 +8,7 @@ import { isCurrent, NAV_GROUPS, TAB_HREFS } from "./nav-items";
 import { Wordmark } from "./wordmark";
 
 const ICONS: Record<string, React.ReactNode> = {
-  "/": (
+  "/today": (
     <>
       <path d="M2 15h20" />
       <path d="M4 19c3-1 4-9 8-12 4 3 5 11 8 12" />
@@ -46,7 +46,7 @@ export function SiteNav() {
   const inMore = !tabs.some((tab) => isCurrent(pathname, tab.href));
 
   // The landing page has its own header.
-  if (pathname === "/welcome") return null;
+  if (pathname === "/") return null;
   return (
     <>
       {/* Desktop rail */}

@@ -24,7 +24,7 @@ const parts = {
   async performance(b) {
     const three = /anatomy\.glb/;
     for (const [w, h, name] of [[1440, 900, "desktop"], [390, 844, "phone"]]) {
-      for (const [url, budget, models] of [["/", 900, 0], ["/body", 2600, 1], ["/training/exercises/back-squat", 2600, 1], ["/nutrition/lab", 1500, 0], ["/food-science", 900, 0], ["/health", 1100, 0]]) {
+      for (const [url, budget, models] of [["/", 900, 0], ["/today", 900, 0], ["/body", 2600, 1], ["/training/exercises/back-squat", 2600, 1], ["/nutrition/lab", 1500, 0], ["/food-science", 900, 0], ["/health", 1100, 0]]) {
         const p = await open(b, w, h); await seed(p); p.net.length = 0;
         await p.goto(BASE + url, { waitUntil: "load" }); await p.waitForTimeout(2500);
         const total = Math.round(p.net.reduce((n, x) => n + x.size, 0) / 1024), glb = p.net.filter((x) => three.test(x.url)).length, over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), canvas = await p.locator("canvas").count();
@@ -45,7 +45,7 @@ const parts = {
     const slug = Object.keys(s.sessions.at(-1).sets)[0];
     await p.goto(BASE + "/training/exercises/" + slug); await p.waitForTimeout(800); ok("exercise history shows it", /40 kg × 8/.test(await p.locator("main").innerText()));
     await p.goto(BASE + "/body"); await p.getByText("My training", { exact: true }).click(); await p.waitForTimeout(1500); ok("body map counts it", /limited training exposure/i.test(await p.locator("main").innerText()));
-    await p.goto(BASE + "/"); await p.waitForTimeout(800); ok("dashboard counts it", /1 of \d sessions this week/.test(await p.locator("main").innerText()));
+    await p.goto(BASE + "/today"); await p.waitForTimeout(800); ok("dashboard counts it", /1 of \d sessions this week/.test(await p.locator("main").innerText()));
     ok("no errors", !p.errors.length, p.errors.join("|").slice(0, 300));
   },
   async nutrition(b) {
@@ -61,7 +61,7 @@ const parts = {
     const s = await state(p); ok("meal saved and eaten", s.meals.length === 1 && s.intake.length === 1);
     await p.locator("#week select").nth(1).selectOption({ label: "Test thali" }); await p.waitForTimeout(300); ok("meal planned", Object.keys((await state(p)).mealPlan).length === 1);
     await p.getByLabel(/This meal against/).selectOption({ index: 2 }); ok("comparison shows", await p.getByRole("region", { name: "Comparison" }).isVisible());
-    await p.goto(BASE + "/"); await p.waitForTimeout(800); const text = await p.locator("main").innerText(); ok("dashboard counts intake", /1 meal recorded today/.test(text));
+    await p.goto(BASE + "/today"); await p.waitForTimeout(800); const text = await p.locator("main").innerText(); ok("dashboard counts intake", /1 meal recorded today/.test(text));
     ok("no errors", !p.errors.length, p.errors.join("|").slice(0, 300));
   },
   async health(b) {
@@ -69,7 +69,7 @@ const parts = {
     await p.locator("#metric").selectOption("ferritin"); await p.locator("#metric-value").fill("9999"); ok("impossible value refused", await p.getByRole("button", { name: "Save measurement" }).isDisabled());
     await p.locator("#metric-value").fill("48"); await p.locator("#metric-checked").check(); await p.getByRole("button", { name: "Save measurement" }).click(); await p.waitForTimeout(300);
     const m = (await state(p)).measurements[0]; ok("lab value keeps its details", m?.value === 48 && m.source === "lab" && m.verified && !!m.date && !!m.method, JSON.stringify(m)); ok("listed with source", /Laboratory/.test(await p.locator("#measurements").innerText()));
-    await seed(p, JSON.stringify({ version: 1, answers: {}, days: {}, bloodPressure: [], sessions: [] })); await p.goto(BASE + "/"); await p.waitForTimeout(800); ok("new person is told numbers are not theirs", /reference Indian adult and not for you/.test(await p.locator("main").innerText()));
+    await seed(p, JSON.stringify({ version: 1, answers: {}, days: {}, bloodPressure: [], sessions: [] })); await p.goto(BASE + "/today"); await p.waitForTimeout(800); ok("new person is told numbers are not theirs", /reference Indian adult and not for you/.test(await p.locator("main").innerText()));
     await p.goto(BASE + "/health"); await p.waitForTimeout(500); ok("no invented health data", /Nothing recorded yet/.test(await p.locator("#measurements").innerText()));
     ok("no errors", !p.errors.length, p.errors.join("|").slice(0, 300));
   },
