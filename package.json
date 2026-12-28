@@ -1,0 +1,51 @@
+{
+  "name": "evolve",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A personal human-performance laboratory: body, training and food in one connected 3D system, with every number labelled and every recommendation sourced.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "tsx --test tests/engine.test.ts tests/records.test.ts tests/server.test.ts tests/motion.test.ts",
+    "acceptance": "node tests/acceptance.mjs",
+    "check": "npm run typecheck && npm run lint && npm run test && npm run build"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "next": "16.5.3",
+    "pg": "^8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3",
+    "three": "^0.180.0",
+    "three-stdlib": "^2.36.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.180.0",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "meshoptimizer": "^1.3.0",
+    "playwright-core": "^1.66.1",
+    "tailwindcss": "4.3.3",
+    "three-mesh-bvh": "^0.8.3",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

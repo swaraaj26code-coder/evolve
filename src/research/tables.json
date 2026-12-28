@@ -1,0 +1,2491 @@
+{
+ "trainingRules": [
+  {
+   "id": "r-sets",
+   "rule": "Hard sets per muscle per week",
+   "range": "4 to 12. Only trained people who have stalled need more; returns shrink beyond about 18 to 20.",
+   "startingPoint": "4 to 6 in weeks 1 to 4, 8 to 10 by week 8, about 12 later. Count a helping muscle as half a set.",
+   "why": "Growth rises with sets, but each one adds less. The week-by-week steps are judgement, not a tested schedule.",
+   "refs": [
+    "currier-2026",
+    "pelland-2026",
+    "roberts-2026"
+   ]
+  },
+  {
+   "id": "r-sessions",
+   "rule": "Strength sessions per week",
+   "range": "2 to 4",
+   "startingPoint": "2 to 3 full-body sessions with a rest day between them",
+   "why": "Each muscle should be trained at least twice a week. Extra days mainly spread the same sets.",
+   "refs": [
+    "currier-2026",
+    "pelland-2026",
+    "paluch-2024"
+   ]
+  },
+  {
+   "id": "r-exercises",
+   "rule": "Exercises per session",
+   "range": "4 to 10",
+   "startingPoint": "5 to 6: a squat or leg press, a hinge, a push, a pull, then 1 or 2 small lifts",
+   "why": "Pushes and pulls for the upper and lower body cover the major muscles.",
+   "refs": [
+    "currier-2026",
+    "paluch-2024"
+   ]
+  },
+  {
+   "id": "r-reps-load",
+   "rule": "Reps and load",
+   "range": "5 to 30 reps for size; at least 80% of one-rep max for maximum strength",
+   "startingPoint": "8 to 12 reps at 40% to 60% of one-rep max. Hold back loads above 80% until about 6 months.",
+   "why": "Size responds to many loads if sets are hard. Strength favours heavier ones.",
+   "refs": [
+    "currier-2026",
+    "roberts-2026",
+    "paluch-2024"
+   ]
+  },
+  {
+   "id": "r-effort",
+   "rule": "Good reps left at the end of a set (reps in reserve)",
+   "range": "1 to 3",
+   "startingPoint": "3 in the first 2 weeks, then 2 to 3",
+   "why": "Reaching failure adds nothing consistent. The extra margin in the first weeks is judgement, to protect form.",
+   "refs": [
+    "currier-2026",
+    "roberts-2026"
+   ]
+  },
+  {
+   "id": "r-rest",
+   "rule": "Rest between sets, in seconds",
+   "range": "60 to 180",
+   "startingPoint": "60 to 90 on small lifts, 120 to 180 on squats, hinges, presses and rows",
+   "why": "More than 60 seconds may help growth slightly. Longer rests keep reps up on big lifts.",
+   "refs": [
+    "singer-2024",
+    "roberts-2026",
+    "currier-2026"
+   ]
+  },
+  {
+   "id": "r-progress",
+   "rule": "Adding weight",
+   "range": "2% to 10% per step",
+   "startingPoint": "Add reps first. Raise the weight after 2 extra reps in two sessions in a row.",
+   "why": "Adding reps and adding weight worked equally well in beginners.",
+   "refs": [
+    "paluch-2024",
+    "chaves-2024"
+   ]
+  },
+  {
+   "id": "r-aerobic",
+   "rule": "Aerobic minutes per week",
+   "range": "150 to 300 moderate, or 75 to 150 vigorous. Aim near 230 moderate if of South Asian descent.",
+   "startingPoint": "10 to 15 minutes of brisk walking on 5 days, adding about 5 minutes per walk each week",
+   "why": "Small amounts help, and gradual build-up is advised. The step size is judgement; the 230 figure is low-certainty.",
+   "refs": [
+    "bull-2020",
+    "iliodromiti-2016"
+   ]
+  },
+  {
+   "id": "r-order",
+   "rule": "Order of cardio and lifting",
+   "range": "Lift first, or keep them at least 3 hours apart",
+   "startingPoint": "Easy walking at any time; hard cardio on days without heavy leg work",
+   "why": "Muscle size is not reduced by cardio. Explosive strength, and leg strength in men, may be.",
+   "refs": [
+    "schumann-2022",
+    "huiberts-2024",
+    "roberts-2026"
+   ]
+  },
+  {
+   "id": "r-steps",
+   "rule": "Daily steps",
+   "range": "7,000 to 10,000",
+   "startingPoint": "Current 7-day average plus about 1,000 steps a day, raised every 1 to 2 weeks",
+   "why": "Under age 60 the curve flattens at 8,000 to 10,000. The step size is judgement.",
+   "refs": [
+    "paluch-2022"
+   ]
+  },
+  {
+   "id": "r-deload",
+   "rule": "Easier weeks",
+   "range": "About 7 days, no more often than every 4 to 6 weeks",
+   "startingPoint": "None planned in the first months. If reps fall in two sessions running or soreness lingers, keep the sessions and halve the sets.",
+   "why": "Trials show no gain from planned easier weeks. A full week off cost trained people some strength.",
+   "refs": [
+    "coleman-2024",
+    "pancar-2026"
+   ]
+  },
+  {
+   "id": "r-stop",
+   "rule": "When to stop and get medical help",
+   "range": "Chest pain, unusual breathlessness, palpitations, dizziness, or brown or cola-coloured urine",
+   "startingPoint": "Stop at once. Do not train again until a doctor has cleared it.",
+   "why": "These can signal a heart problem or severe muscle breakdown.",
+   "refs": [
+    "paluch-2024",
+    "rawson-2017"
+   ]
+  }
+ ],
+ "mechanics": [
+  {
+   "movement": "Squat pattern",
+   "primeMovers": "Quadriceps, gluteus maximus",
+   "synergists": "Adductor magnus, hamstrings, soleus",
+   "stabilisers": "Erector spinae, abdominal wall, gluteus medius and minimus, foot muscles",
+   "jointActions": "Down: hip and knee flexion, ankle dorsiflexion. Up: hip and knee extension, ankle plantarflexion",
+   "commonErrors": "Heels lifting, knees caving in, lower back rounding, depth shrinking as load rises",
+   "saferOption": "Box squat or light goblet squat; leg press if balance or ankles limit depth"
+  },
+  {
+   "movement": "Hip hinge",
+   "primeMovers": "Gluteus maximus, hamstrings",
+   "synergists": "Adductor magnus; quadriceps when lifting from the floor",
+   "stabilisers": "Erector spinae, latissimus dorsi, abdominal wall, trapezius, forearm flexors",
+   "jointActions": "Down: hip flexion with slight knee bend. Up: hip extension, spine held neutral",
+   "commonErrors": "Rounding the lower back, turning it into a squat, weight drifting forward",
+   "saferOption": "Light dumbbell Romanian deadlift to mid-shin, or a cable pull-through"
+  },
+  {
+   "movement": "Horizontal press",
+   "primeMovers": "Pectoralis major, triceps brachii",
+   "synergists": "Anterior deltoid, coracobrachialis",
+   "stabilisers": "Rotator cuff, serratus anterior, middle and lower trapezius; abdominal wall in push-ups",
+   "jointActions": "Shoulder horizontal adduction and elbow extension; shoulder blades protract in push-ups",
+   "commonErrors": "Elbows flared wide, shoulders rolling forward, bouncing the bar, hips sagging in push-ups",
+   "saferOption": "Incline push-up, machine press or dumbbell floor press; use safety bars for barbells"
+  },
+  {
+   "movement": "Vertical press",
+   "primeMovers": "Anterior and middle deltoid, triceps brachii",
+   "synergists": "Upper pectoralis major, supraspinatus, upper trapezius, serratus anterior",
+   "stabilisers": "Rotator cuff, lower trapezius, abdominal wall, gluteal muscles",
+   "jointActions": "Shoulder abduction and flexion, upward rotation of the shoulder blade, elbow extension",
+   "commonErrors": "Arching the lower back, flaring the ribs, pressing forward, forcing a painful range",
+   "saferOption": "Seated dumbbell press with back support, or a high-incline press"
+  },
+  {
+   "movement": "Horizontal pull",
+   "primeMovers": "Latissimus dorsi, rhomboids, middle trapezius",
+   "synergists": "Posterior deltoid, teres major, biceps brachii, brachialis, brachioradialis",
+   "stabilisers": "Erector spinae, rotator cuff, abdominal wall, forearm flexors",
+   "jointActions": "Shoulder extension, shoulder blade retraction, elbow flexion",
+   "commonErrors": "Jerking with the trunk, shrugging, rounding the lower back, stopping short",
+   "saferOption": "Chest-supported row, seated cable row, or one-arm row with a hand on a bench"
+  },
+  {
+   "movement": "Vertical pull",
+   "primeMovers": "Latissimus dorsi, teres major",
+   "synergists": "Biceps brachii, brachialis, brachioradialis, lower and middle trapezius, rhomboids, posterior deltoid",
+   "stabilisers": "Rotator cuff, abdominal wall, forearm flexors",
+   "jointActions": "Shoulder adduction or extension, shoulder blade depression and downward rotation, elbow flexion",
+   "commonErrors": "Swinging, pulling behind the neck, leaning far back, cutting the top range",
+   "saferOption": "Light lat pulldown to the upper chest, or band-assisted pull-up"
+  },
+  {
+   "movement": "Lunge or split squat",
+   "primeMovers": "Quadriceps, gluteus maximus",
+   "synergists": "Adductor magnus, hamstrings, soleus",
+   "stabilisers": "Gluteus medius and minimus, abdominal wall, quadratus lumborum, ankle muscles",
+   "jointActions": "Front leg: hip and knee flexion going down, hip and knee extension going up",
+   "commonErrors": "Front knee caving in, stance too narrow, pushing off the back leg, trunk tipping",
+   "saferOption": "Split squat holding a rail with shorter depth, or a low step-up"
+  },
+  {
+   "movement": "Hip extension bridge",
+   "primeMovers": "Gluteus maximus",
+   "synergists": "Hamstrings, adductor magnus",
+   "stabilisers": "Abdominal wall, erector spinae, gluteus medius, quadriceps",
+   "jointActions": "Hip extension from a flexed position with knees bent near 90 degrees",
+   "commonErrors": "Arching the lower back at the top, feet too far away, rushing the lockout",
+   "saferOption": "Body-weight floor bridge first, then add load or use one leg"
+  },
+  {
+   "movement": "Calf raise",
+   "primeMovers": "Gastrocnemius, soleus",
+   "synergists": "Tibialis posterior, fibularis longus and brevis, long toe flexors",
+   "stabilisers": "Small foot muscles, quadriceps, gluteal muscles",
+   "jointActions": "Ankle plantarflexion; straight knee favours gastrocnemius, bent knee favours soleus",
+   "commonErrors": "Bouncing, short range, rolling onto the outer foot, adding load too fast",
+   "saferOption": "Two-leg raise on a flat floor with wall support, then on a step"
+  },
+  {
+   "movement": "Elbow flexion (curl)",
+   "primeMovers": "Biceps brachii, brachialis",
+   "synergists": "Brachioradialis, pronator teres",
+   "stabilisers": "Anterior deltoid, rotator cuff, wrist flexors, trapezius",
+   "jointActions": "Elbow flexion, with forearm supination when the palm turns up",
+   "commonErrors": "Swinging the trunk, elbows drifting forward, bending the wrists, dropping the weight",
+   "saferOption": "Seated dumbbell or cable curl; hammer grip if wrists or elbows are sore"
+  },
+  {
+   "movement": "Elbow extension (triceps)",
+   "primeMovers": "Triceps brachii: long, lateral and medial heads",
+   "synergists": "Anconeus",
+   "stabilisers": "Rotator cuff, latissimus dorsi, posterior deltoid, wrist muscles, abdominal wall",
+   "jointActions": "Elbow extension; overhead positions lengthen the long head",
+   "commonErrors": "Elbows drifting, shoulders rolling forward, back arching overhead, load too heavy to control",
+   "saferOption": "Cable or band pressdown; overhead version only if the shoulder is comfortable"
+  },
+  {
+   "movement": "Lateral raise",
+   "primeMovers": "Middle deltoid",
+   "synergists": "Supraspinatus, anterior deltoid, upper trapezius, serratus anterior",
+   "stabilisers": "Rotator cuff, lower trapezius, forearm muscles, abdominal wall",
+   "jointActions": "Shoulder abduction with upward rotation of the shoulder blade",
+   "commonErrors": "Swinging, shrugging, going too heavy, thumbs pointing down",
+   "saferOption": "Light dumbbells or cable, arms slightly forward, stop at shoulder height"
+  },
+  {
+   "movement": "Trunk anti-extension and anti-rotation",
+   "primeMovers": "Rectus abdominis, internal and external obliques",
+   "synergists": "Transversus abdominis, multifidus",
+   "stabilisers": "Gluteus maximus, erector spinae, serratus anterior, shoulder muscles",
+   "jointActions": "No movement: the trunk resists extension, side bending and rotation",
+   "commonErrors": "Hips sagging or lifting, ribs flaring, breath held, carrying on after form fails",
+   "saferOption": "Dead bug, plank from the knees, or a light band press-out"
+  },
+  {
+   "movement": "Loaded carry",
+   "primeMovers": "Forearm flexors and upper trapezius hold the load; hip and knee extensors drive walking",
+   "synergists": "Hamstrings, calf muscles, deltoids",
+   "stabilisers": "Obliques, quadratus lumborum, erector spinae, gluteus medius, rotator cuff",
+   "jointActions": "Walking with trunk and shoulders still; one-sided loads resist side bending",
+   "commonErrors": "Leaning, shrugging, rushing, holding the breath, loads too heavy to set down safely",
+   "saferOption": "Two light dumbbells over a short clear path before one-sided carries"
+  }
+ ],
+ "openQuestions": [
+  "How many weekly sets beyond about 10 to 12 are worth the time, and how should sets that only help a muscle be counted?",
+  "How close to failure should sets go for growth? The 2026 ACSM review accepts 2 to 3 reps in reserve, while a 2025 expert meeting asks for 2 or fewer.",
+  "Does raising fitness lengthen life, or do fitter people simply differ in other ways? Accident deaths showed the same gap as early deaths overall.",
+  "Does endurance work reduce leg strength gains in men? Two large reviews disagree.",
+  "Does ordinary training build bone in healthy people in their twenties? Pooled jump trials say a little; a 24-week trial of combined training found no change.",
+  "Do people of South Asian descent need more weekly activity for the same protection? The main evidence is a small one-time study.",
+  "Sex, waist, training history, dairy and soy acceptance are needed before targets are final.",
+  "Upper limits for women for niacin, B6, folate, vitamins A, C and D could not be read in the ICMR-NIN report.",
+  "Is the iodine allowance 140 or 150 µg? Two ICMR-NIN documents differ.",
+  "Heart safety of two or more eggs a day in young Indians is not well studied.",
+  "No official Indian EPA and DHA target was found.",
+  "Does taking vitamin D with a meal change longer-term status? One trial says yes (PMID 22190928); two found no lasting difference (PMIDs 23427007, 27213447).",
+  "Does egg lower plant iron absorption? Egg white cut it by 72% in one test meal (PMID 3337027); egg albumin had no effect in another study (PMID 570683).",
+  "Do any live cultures survive in cooked idli or dosa? No count was found. Heat tests on a common lactic acid bacterium suggest few would (PMID 27260362).",
+  "Do people adapt to phytate? Eight weeks of a high-phytate diet raised the iron response to a test meal by 41% in 28 women (PMID 26041677), but zinc absorption did not adapt (PMID 18469257).",
+  "No human trial was found on onion or garlic and minerals, sprouted pulses and mineral absorption, or amla eaten with a meal.",
+  "No long trial was found on tea timing and iron stores, or on meal order in South Asian adults.",
+  "Does creatine affect hair beyond 12 weeks in people prone to pattern baldness?",
+  "How common is liver injury from ashwagandha in India? Case reports cannot give a rate.",
+  "Does algal omega-3 benefit healthy young vegetarians beyond raising blood levels? Not confirmed here.",
+  "How far do evening exercise findings, based on heart rate, apply to lifting?",
+  "Which FSSAI supplement rules changed after the 2020 document? Later rules were not opened."
+ ],
+ "rda": [
+  {
+   "nutrient": "Protein",
+   "key": "protein",
+   "unit": "g/kg",
+   "kind": "RDA",
+   "men": {
+    "ear": 0.66,
+    "rda": 0.83,
+    "tul": null
+   },
+   "women": {
+    "ear": 0.66,
+    "rda": 0.83,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Limit is given as under 40% of energy. ICMR-NIN gives 1 g/kg for cereal-based diets with low-quality protein."
+  },
+  {
+   "nutrient": "Fibre",
+   "key": "fibre",
+   "unit": "g",
+   "kind": "RDA",
+   "men": {
+    "ear": null,
+    "rda": 30,
+    "tul": null
+   },
+   "women": {
+    "ear": null,
+    "rda": 25,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Sedentary values. Moderate work: 40 (men), 30 (women). General guide: about 30 g per 2,000 kcal."
+  },
+  {
+   "nutrient": "Vitamin A",
+   "key": "vitaminA",
+   "unit": "µg",
+   "kind": "RDA",
+   "men": {
+    "ear": 460,
+    "rda": 1000,
+    "tul": 3000
+   },
+   "women": {
+    "ear": 390,
+    "rda": 840,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Retinol equivalents. The upper limit for women could not be read reliably."
+  },
+  {
+   "nutrient": "Thiamine",
+   "key": "thiamine",
+   "unit": "mg",
+   "kind": "RDA",
+   "men": {
+    "ear": 1.2,
+    "rda": 1.4,
+    "tul": null
+   },
+   "women": {
+    "ear": 1.1,
+    "rda": 1.4,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Sedentary values. Moderate work RDA: 1.8 (men), 1.7 (women)."
+  },
+  {
+   "nutrient": "Riboflavin",
+   "key": "riboflavin",
+   "unit": "mg",
+   "kind": "RDA",
+   "men": {
+    "ear": 1.6,
+    "rda": 2.0,
+    "tul": null
+   },
+   "women": {
+    "ear": 1.6,
+    "rda": 1.9,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Sedentary values. Moderate work RDA: 2.5 (men), 2.4 (women)."
+  },
+  {
+   "nutrient": "Niacin",
+   "key": "niacin",
+   "unit": "mg",
+   "kind": "RDA",
+   "men": {
+    "ear": 12,
+    "rda": 14,
+    "tul": 35
+   },
+   "women": {
+    "ear": 9,
+    "rda": 11,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Sedentary values. Moderate work RDA: 18 (men), 14 (women). The upper limit for women could not be read reliably."
+  },
+  {
+   "nutrient": "Vitamin B6",
+   "key": "vitaminB6",
+   "unit": "mg",
+   "kind": "RDA",
+   "men": {
+    "ear": 1.6,
+    "rda": 1.9,
+    "tul": 100
+   },
+   "women": {
+    "ear": 1.6,
+    "rda": 1.9,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Sedentary values. Moderate work RDA: 2.4 (men), 1.9 (women). The upper limit for women could not be read reliably."
+  },
+  {
+   "nutrient": "Folate",
+   "key": "folate",
+   "unit": "µg",
+   "kind": "RDA",
+   "men": {
+    "ear": 250,
+    "rda": 300,
+    "tul": 1000
+   },
+   "women": {
+    "ear": 180,
+    "rda": 220,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "The upper limit for women could not be read reliably."
+  },
+  {
+   "nutrient": "Vitamin B12",
+   "key": "vitaminB12",
+   "unit": "µg",
+   "kind": "RDA",
+   "men": {
+    "ear": 2,
+    "rda": 2.2,
+    "tul": null
+   },
+   "women": {
+    "ear": 2,
+    "rda": 2.2,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": null
+  },
+  {
+   "nutrient": "Vitamin C",
+   "key": "vitaminC",
+   "unit": "mg",
+   "kind": "RDA",
+   "men": {
+    "ear": 65,
+    "rda": 80,
+    "tul": 2000
+   },
+   "women": {
+    "ear": 55,
+    "rda": 65,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "The upper limit for women could not be read reliably."
+  },
+  {
+   "nutrient": "Vitamin D",
+   "key": "vitaminD",
+   "unit": "IU",
+   "kind": "RDA",
+   "men": {
+    "ear": 400,
+    "rda": 600,
+    "tul": 4000
+   },
+   "women": {
+    "ear": 400,
+    "rda": 600,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "The upper limit for women could not be read reliably. The US Institute of Medicine 2011 report uses 4,000 IU for everyone aged 9 and over (PMID 21118827)."
+  },
+  {
+   "nutrient": "Vitamin E",
+   "key": "vitaminE",
+   "unit": "mg",
+   "kind": "suggested range",
+   "men": {
+    "ear": null,
+    "rda": null,
+    "tul": null
+   },
+   "women": {
+    "ear": null,
+    "rda": null,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "No RDA or upper limit. Suggested 7.5 to 10 mg tocopherol a day."
+  },
+  {
+   "nutrient": "Vitamin K",
+   "key": "vitaminK",
+   "unit": "µg",
+   "kind": "recommended intake",
+   "men": {
+    "ear": null,
+    "rda": 55,
+    "tul": null
+   },
+   "women": {
+    "ear": null,
+    "rda": 55,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Recommendation for adults; no EAR or upper limit found."
+  },
+  {
+   "nutrient": "Calcium",
+   "key": "calcium",
+   "unit": "mg",
+   "kind": "RDA",
+   "men": {
+    "ear": 800,
+    "rda": 1000,
+    "tul": 2500
+   },
+   "women": {
+    "ear": 800,
+    "rda": 1000,
+    "tul": 2500
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": null
+  },
+  {
+   "nutrient": "Iron",
+   "key": "iron",
+   "unit": "mg",
+   "kind": "RDA",
+   "men": {
+    "ear": 11,
+    "rda": 19,
+    "tul": 45
+   },
+   "women": {
+    "ear": 15,
+    "rda": 29,
+    "tul": 45
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": null
+  },
+  {
+   "nutrient": "Zinc",
+   "key": "zinc",
+   "unit": "mg",
+   "kind": "RDA",
+   "men": {
+    "ear": 14.1,
+    "rda": 17,
+    "tul": 40
+   },
+   "women": {
+    "ear": 11,
+    "rda": 13.2,
+    "tul": 40
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "The official brief note gives 14 (EAR, men) and 13.0 (RDA, women)."
+  },
+  {
+   "nutrient": "Magnesium",
+   "key": "magnesium",
+   "unit": "mg",
+   "kind": "RDA",
+   "men": {
+    "ear": 370,
+    "rda": 440,
+    "tul": 350
+   },
+   "women": {
+    "ear": 310,
+    "rda": 370,
+    "tul": 350
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "The upper limit covers supplements only, not food, so it can sit below the RDA."
+  },
+  {
+   "nutrient": "Iodine",
+   "key": "iodine",
+   "unit": "µg",
+   "kind": "RDA",
+   "men": {
+    "ear": 95,
+    "rda": 140,
+    "tul": 1100
+   },
+   "women": {
+    "ear": 95,
+    "rda": 140,
+    "tul": 1100
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "The official brief note gives an RDA of 150."
+  },
+  {
+   "nutrient": "Selenium",
+   "key": "selenium",
+   "unit": "µg",
+   "kind": "AI",
+   "men": {
+    "ear": null,
+    "rda": 40,
+    "tul": null
+   },
+   "women": {
+    "ear": null,
+    "rda": 40,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Adequate intake; no upper limit given in this source."
+  },
+  {
+   "nutrient": "Potassium",
+   "key": "potassium",
+   "unit": "mg",
+   "kind": "recommended intake",
+   "men": {
+    "ear": null,
+    "rda": 3500,
+    "tul": null
+   },
+   "women": {
+    "ear": null,
+    "rda": 3500,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Recommended intake, for people with normal kidneys. WHO: at least 3,510 mg."
+  },
+  {
+   "nutrient": "Sodium",
+   "key": "sodium",
+   "unit": "mg",
+   "kind": "limit",
+   "men": {
+    "ear": null,
+    "rda": 2000,
+    "tul": null
+   },
+   "women": {
+    "ear": null,
+    "rda": 2000,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "A limit, not a target: 2,000 mg equals 5 g salt. One page of the 2024 guidelines says 2,300 mg."
+  },
+  {
+   "nutrient": "Phosphorus",
+   "key": "phosphorus",
+   "unit": "mg",
+   "kind": "recommended intake",
+   "men": {
+    "ear": null,
+    "rda": 1000,
+    "tul": null
+   },
+   "women": {
+    "ear": null,
+    "rda": 1000,
+    "tul": null
+   },
+   "source": "ICMR-NIN 2020 short report",
+   "sourceUrl": "https://drklbcollege.ac.in/wp-content/uploads/2020/03/DOC-20220614-WA0002_-1.pdf",
+   "note": "Given as a 1:1 ratio with calcium."
+  },
+  {
+   "nutrient": "Choline",
+   "key": "choline",
+   "unit": "mg",
+   "kind": "AI",
+   "men": {
+    "ear": null,
+    "rda": 550,
+    "tul": 3500
+   },
+   "women": {
+    "ear": null,
+    "rda": 425,
+    "tul": 3500
+   },
+   "source": "US Institute of Medicine values quoted in PMID 38187796",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10770654/",
+   "note": "US adequate intake; ICMR-NIN value not found. Europe uses 400 mg."
+  },
+  {
+   "nutrient": "ALA (plant omega-3)",
+   "key": "ala",
+   "unit": "g",
+   "kind": "AI",
+   "men": {
+    "ear": null,
+    "rda": 1.6,
+    "tul": null
+   },
+   "women": {
+    "ear": null,
+    "rda": 1.1,
+    "tul": null
+   },
+   "source": "US values quoted in PMID 31590264",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6835948/",
+   "note": "US adequate intake. ICMR-NIN gives 2.2 g a day of total omega-3."
+  },
+  {
+   "nutrient": "EPA + DHA",
+   "key": "epaDha",
+   "unit": "mg",
+   "kind": "none",
+   "men": {
+    "ear": null,
+    "rda": null,
+    "tul": null
+   },
+   "women": {
+    "ear": null,
+    "rda": null,
+    "tul": null
+   },
+   "source": null,
+   "sourceUrl": null,
+   "note": "No official Indian value found. The NIH page was not opened."
+  }
+ ],
+ "tests": [
+  {
+   "test": "Complete blood count",
+   "justifiedWhen": "No recent result, or tiredness, breathlessness, heavy periods or a low B12 or ferritin.",
+   "notNeededWhen": "A recent normal result and no symptoms.",
+   "whatItCannotTell": "A normal count does not rule out low iron stores or low B12.",
+   "refs": [
+    "mei-2021",
+    "naik-2018"
+   ]
+  },
+  {
+   "test": "Ferritin with CRP",
+   "justifiedWhen": "Little or no meat plus periods, tiredness, hair shedding, blood donation, or before any iron tablet.",
+   "notNeededWhen": "No symptoms, no heavy blood loss and a recent normal result.",
+   "whatItCannotTell": "Inflammation can hide low iron, which is why CRP is added. Cut-offs of 15 and 25 µg/L in women are both in use.",
+   "refs": [
+    "mei-2021",
+    "neufingerl-2021"
+   ]
+  },
+  {
+   "test": "Vitamin B12, then methylmalonic acid or holotranscobalamin",
+   "justifiedWhen": "Once now, because meat and fish are absent and shortage is often silent. Add methylmalonic acid if B12 is 148 to 260 pmol/L.",
+   "notNeededWhen": "Repeat tests after a clearly normal result with a steady B12 source.",
+   "whatItCannotTell": "A borderline serum B12 alone cannot confirm or exclude deficiency.",
+   "refs": [
+    "naik-2018",
+    "gueant-2026"
+   ]
+  },
+  {
+   "test": "25-hydroxyvitamin D",
+   "justifiedWhen": "Bone pain, muscle weakness, a fracture after a minor fall, or a condition the doctor is following.",
+   "notNeededWhen": "Routine curiosity in a healthy adult.",
+   "whatItCannotTell": "No agreed level predicts better health in healthy adults.",
+   "refs": [
+    "demay-2024"
+   ]
+  },
+  {
+   "test": "Lipid profile",
+   "justifiedWhen": "No result on file, a family history of early heart disease, or several eggs a day.",
+   "notNeededWhen": "A recent normal result and an unchanged diet.",
+   "whatItCannotTell": "One result does not show lifetime risk, and response to eggs differs between people.",
+   "refs": [
+    "rouhani-2018",
+    "drouin-chartier-2020"
+   ]
+  },
+  {
+   "test": "HbA1c or fasting glucose",
+   "justifiedWhen": "BMI of 23 or more in an Asian adult, more so with a large waist or a parent with diabetes.",
+   "notNeededWhen": "A normal result already in the recent check-up.",
+   "whatItCannotTell": "It cannot show which foods raise your sugar.",
+   "refs": [
+    "hsu-2015"
+   ]
+  },
+  {
+   "test": "Creatinine and eGFR",
+   "justifiedWhen": "High blood pressure, diabetes, past kidney trouble, or a baseline before creatine or a high protein intake.",
+   "notNeededWhen": "A normal recent result and no risk factor.",
+   "whatItCannotTell": "Creatine can raise creatinine without kidney damage. Tell the doctor, who may use cystatin C instead.",
+   "refs": [
+    "almeida-2026",
+    "devries-2018"
+   ]
+  },
+  {
+   "test": "TSH",
+   "justifiedWhen": "Symptoms such as unexplained weight change, feeling cold or a neck swelling, thyroid medicine, or planning pregnancy.",
+   "notNeededWhen": "No symptoms.",
+   "whatItCannotTell": "A small rise alone does not explain slow muscle gain.",
+   "refs": [
+    "lefevre-2015",
+    "otun-2019"
+   ]
+  },
+  {
+   "test": "Uric acid",
+   "justifiedWhen": "Sudden hot, swollen joints or kidney stones.",
+   "notNeededWhen": "No symptoms; a raised result alone usually leads to no drug treatment.",
+   "whatItCannotTell": "A high value does not mean gout will follow.",
+   "refs": [
+    "fitzgerald-2020"
+   ]
+  },
+  {
+   "test": "Testosterone",
+   "justifiedWhen": "In men: low sex drive, erection problems or other matching symptoms. Fasting, in the morning, and repeated.",
+   "notNeededWhen": "Slow progress in the gym without symptoms.",
+   "whatItCannotTell": "One low result is not a diagnosis.",
+   "refs": [
+    "bhasin-2018"
+   ]
+  }
+ ],
+ "seekCare": [
+  {
+   "sign": "Chest pain, fainting or severe breathlessness during exercise",
+   "action": "emergency",
+   "why": "May be a heart or lung problem."
+  },
+  {
+   "sign": "Swelling of the face or throat, or trouble breathing after a food",
+   "action": "emergency",
+   "why": "Possible severe allergic reaction."
+  },
+  {
+   "sign": "Confusion or collapse in the heat",
+   "action": "emergency",
+   "why": "Possible heat stroke."
+  },
+  {
+   "sign": "Dark brown urine with severe muscle pain after training",
+   "action": "emergency",
+   "why": "Possible muscle breakdown that can harm the kidneys."
+  },
+  {
+   "sign": "Black or bloody stools, or vomiting blood",
+   "action": "emergency",
+   "why": "Possible bleeding in the gut."
+  },
+  {
+   "sign": "Vomiting or diarrhoea with fever, or unable to keep fluids down",
+   "action": "same-day",
+   "why": "Risk of dehydration or serious infection."
+  },
+  {
+   "sign": "Numb or tingling feet, poor balance or memory change",
+   "action": "book a visit",
+   "why": "Can come from B12 deficiency."
+  },
+  {
+   "sign": "Lasting tiredness, breathlessness on stairs or pale skin",
+   "action": "book a visit",
+   "why": "Needs a check for anaemia and its cause."
+  },
+  {
+   "sign": "Weight loss without trying",
+   "action": "book a visit",
+   "why": "Needs a cause, not a diet change."
+  },
+  {
+   "sign": "Missed periods, or constant worry about food and weight",
+   "action": "book a visit",
+   "why": "May mean too little energy or an eating problem."
+  },
+  {
+   "sign": "Known kidney, liver, thyroid or heart disease, diabetes, pregnancy or regular medicines",
+   "action": "book a visit",
+   "why": "Protein, salt, potassium and supplement advice changes."
+  },
+  {
+   "sign": "Trouble or pain when swallowing, or food sticking",
+   "action": "same-day",
+   "why": "Needs checking before more reflux advice."
+  },
+  {
+   "sign": "Chest pain you cannot be sure is reflux",
+   "action": "emergency",
+   "why": "Heart pain and reflux can feel alike."
+  },
+  {
+   "sign": "Reflux twice a week or more for several weeks",
+   "action": "book a visit",
+   "why": "It can be treated, and may need a closer look."
+  }
+ ],
+ "energyRules": [
+  {
+   "bmrEquations": [
+    {
+     "name": "Mifflin-St Jeor",
+     "formulaMen": "10 x kg + 6.25 x cm - 5 x age + 5",
+     "formulaWomen": "10 x kg + 6.25 x cm - 5 x age - 161",
+     "population": "498 healthy adults aged 19 to 78",
+     "typicalError": "Explains 71% of variation; no error range read for Indian adults",
+     "ref": "mifflin-1990"
+    }
+   ],
+   "activityMultipliers": [
+    {
+     "level": "Desk job, measured",
+     "pal": 1.35,
+     "description": "Average in 19 urban South Indian young men",
+     "ref": "sinha-2021"
+    },
+    {
+     "level": "Desk job, guideline",
+     "pal": 1.53,
+     "description": "Assumed Indian value, higher than measured",
+     "ref": "sinha-2021"
+    },
+    {
+     "level": "Light",
+     "pal": 1.4,
+     "description": "Band 1.40 to 1.69",
+     "ref": "westerterp-2013"
+    },
+    {
+     "level": "Active",
+     "pal": 1.7,
+     "description": "Band 1.70 to 1.99",
+     "ref": "westerterp-2013"
+    },
+    {
+     "level": "Vigorous",
+     "pal": 2.0,
+     "description": "Band 2.00 to 2.40",
+     "ref": "westerterp-2013"
+    }
+   ],
+   "adjustments": [
+    {
+     "goal": "Gain muscle",
+     "change": "+5 to 10%, or 0.25 to 0.5% of body weight a week",
+     "why": "Larger surpluses mostly add fat",
+     "ref": "helms-2023"
+    },
+    {
+     "goal": "Lose fat and keep muscle",
+     "change": "Deficit well under 500 kcal a day",
+     "why": "Near 500 kcal, lean gains stopped on average",
+     "ref": "murphy-2022"
+    }
+   ]
+  }
+ ],
+ "verificationNotes": [
+  "Support strings for icmr-nin-2020, dgi-2024 and who-diet-2026 come from notes taken when the pages were open; re-open the pages to check them.",
+  "seekCare and the symptom lists in tests are general safety advice, not taken from the listed papers.",
+  "Calorie step size, weighing frequency and number of meals are practical judgement."
+ ],
+ "interactions": [
+  {
+   "id": "lemon-dal",
+   "foodA": "Dal, chana, rajma and other pulses",
+   "foodB": "Lemon, amla or another vitamin C source",
+   "mechanism": "Vitamin C helps change plant iron into the form the gut can absorb.",
+   "category": "improved absorption",
+   "effect": "Added vitamin C raised iron absorption from a rice meal by 270% to 350% in Indian women. Lime juice with meals for 8 months did not change iron status.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "sometimes",
+   "meaningNote": "Most useful with low iron stores or a mostly plant diet. No human study of amla eaten with a meal was found.",
+   "quantityTiming": "Same meal, lemon added after cooking. The lime trial gave 25 mg vitamin C per meal; 25 g guava gave about 57 mg.",
+   "adverse": "Very sour foods may bother people with acid reflux.",
+   "relevance": "Cheap and suits a vegetable and egg diet; iron status is unknown.",
+   "recommendation": "Squeeze lemon on dal after cooking, and use guava or another strong vitamin C food when iron matters.",
+   "evidence": "context-dependent",
+   "humanData": true,
+   "refs": [
+    "thankachan-2008",
+    "garcia-2003",
+    "nyakundi-2026",
+    "kiela-2016"
+   ]
+  },
+  {
+   "id": "fruit-plant-iron",
+   "foodA": "Rice, roti, millet or a pulse meal",
+   "foodB": "Guava, orange or papaya",
+   "mechanism": "The fruit supplies vitamin C, which keeps plant iron in an absorbable form.",
+   "category": "improved absorption",
+   "effect": "Guava (100 g) with a rice meal raised iron absorption from about 9% to between 19% and 24%. Across trials haemoglobin rose only 1.3 g/L.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "sometimes",
+   "meaningNote": "Status gains were small and were tested in females and children, not in men.",
+   "quantityTiming": "About 75 to 100 g guava in the same meal; 75 g supplied about 170 mg vitamin C in one trial.",
+   "adverse": "Zinc absorption did not improve. People with diabetes should count the fruit as carbohydrate.",
+   "relevance": "Fruit with lunch is easy to do; sex and iron status are unknown.",
+   "recommendation": "Eat guava, orange or papaya with the most iron-rich plant meal, not hours later.",
+   "evidence": "context-dependent",
+   "humanData": true,
+   "refs": [
+    "nair-2013",
+    "nyakundi-2026"
+   ]
+  },
+  {
+   "id": "tea-coffee-meal",
+   "foodA": "Tea or coffee, with or without milk",
+   "foodB": "Plant meals that supply iron",
+   "mechanism": "Polyphenols in the drink bind plant iron, so less is absorbed.",
+   "category": "reduced absorption",
+   "effect": "One cup of tea cut iron absorption from a rice meal by 49%, two cups by 66%. Black tea with bread cut it by 79% to 94%.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "sometimes",
+   "meaningNote": "Matters most with low ferritin, heavy periods or mostly plant iron. Milk in tea makes little or no difference.",
+   "quantityTiming": "Tea taken 1 hour after the meal had about half the blocking effect (18% against 37%).",
+   "adverse": "Peppermint and other herb teas and cocoa also reduce iron absorption.",
+   "relevance": "Chai with meals is common; tea habit and iron status are unknown.",
+   "recommendation": "Drink tea or coffee between meals, at least 1 hour after eating. Have water with iron-rich meals.",
+   "evidence": "established",
+   "humanData": true,
+   "refs": [
+    "thankachan-2008",
+    "hurrell-1999",
+    "ahmadfuzi-2017"
+   ]
+  },
+  {
+   "id": "grain-pulse",
+   "foodA": "Rice, roti or millet",
+   "foodB": "Dal, chana, rajma or other pulses",
+   "mechanism": "Pulses are short of methionine and grains are short of lysine, so each fills the other's gap.",
+   "category": "increased bioavailability",
+   "effect": "Adding rice to lentils lowered tracer amino acid oxidation by up to 16%, a sign of better protein use.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "sometimes",
+   "meaningNote": "Variety across the day is enough. There is no evidence that the two must share a meal.",
+   "quantityTiming": "The study mixed lentils and rice 1:1. Eat both within the same day.",
+   "adverse": "Large rice portions can crowd out protein foods.",
+   "relevance": "Supports a muscle goal on a mostly plant diet; daily protein intake is unknown.",
+   "recommendation": "Keep dal with rice, khichdi or chana with roti, and make the pulse portion bigger rather than the grain.",
+   "evidence": "established",
+   "humanData": true,
+   "refs": [
+    "rafii-2022",
+    "mariotti-2019"
+   ]
+  },
+  {
+   "id": "soak-sprout-ferment",
+   "foodA": "Whole grains and pulses",
+   "foodB": "Soaking, sprouting or fermenting before cooking",
+   "mechanism": "These steps help break down phytate and tannins that hold on to minerals.",
+   "category": "increased bioavailability",
+   "effect": "Idli batter freed 71% more zinc and 277% more iron in the laboratory. Sprouted green gram freed 62% more iron but 44% less zinc.",
+   "isReal": "likely",
+   "clinicallyMeaningful": "unknown",
+   "meaningNote": "Longer trials of low-phytate bread did not raise iron stores, so treat this as a small plus.",
+   "quantityTiming": "Soak whole pulses 10 to 12 hours. Sprouting in the study took 48 hours.",
+   "adverse": "Raw sprouts can carry Salmonella and harmful E. coli. Raw or undercooked rajma is toxic.",
+   "relevance": "Useful because pulses and grains carry much of the protein and iron in this diet.",
+   "recommendation": "Soak whole pulses, drain and cook until soft, ferment batters as usual, and always cook sprouts.",
+   "evidence": "context-dependent",
+   "humanData": true,
+   "refs": [
+    "hemalatha-2007",
+    "nikolaou-2026",
+    "hurrell-2003",
+    "miyahira-2021",
+    "watier-grillot-2023"
+   ]
+  },
+  {
+   "id": "oil-vegetables",
+   "foodA": "Orange, red and dark green vegetables",
+   "foodB": "A small amount of oil",
+   "mechanism": "Fat and bile form tiny droplets that carry carotenoids and vitamins E and K to the gut wall.",
+   "category": "improved absorption",
+   "effect": "Beta-carotene uptake from salad rose steadily up to 8 g oil. Tomatoes cooked in oil raised blood lycopene by 82%; without oil it did not change.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "sometimes",
+   "meaningNote": "Matters mainly for fat-free salads and plain boiled vegetables. No health outcome was measured.",
+   "quantityTiming": "About 4 to 8 g oil (1 to 2 teaspoons) per person in the same dish or meal.",
+   "adverse": "Extra oil adds calories quickly.",
+   "relevance": "Fits home cooking; the right amount of oil depends on a weight goal that is not confirmed.",
+   "recommendation": "Cook or dress vegetables with a measured 1 to 2 teaspoons of oil per person.",
+   "evidence": "established",
+   "humanData": true,
+   "refs": [
+    "white-2017",
+    "fielding-2005",
+    "kiela-2016"
+   ]
+  },
+  {
+   "id": "egg-vegetables",
+   "foodA": "Raw or cooked vegetables",
+   "foodB": "Whole egg with yolk",
+   "mechanism": "Yolk fat helps carry carotenoids across the gut wall, and yolk adds a little of its own.",
+   "category": "improved absorption",
+   "effect": "Three eggs with salad gave about eight times the carotenoid response of salad alone. One and a half eggs showed no significant gain.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "unknown",
+   "meaningNote": "Blood levels rose over 10 hours in 16 young men. No health outcome was tested.",
+   "quantityTiming": "Same meal. The clear effect needed 3 whole eggs (150 g) plus 3 g oil.",
+   "adverse": "How many eggs a day is sensible depends on blood lipids, which have not been seen.",
+   "relevance": "Eggs are already eaten, so pairing them with vegetables costs nothing.",
+   "recommendation": "Eat eggs with vegetables, such as bhurji with capsicum, tomato or spinach, rather than eggs alone.",
+   "evidence": "context-dependent",
+   "humanData": true,
+   "refs": [
+    "kim-2015"
+   ]
+  },
+  {
+   "id": "egg-plant-iron",
+   "foodA": "Egg",
+   "foodB": "Iron from pulses, grains and greens",
+   "mechanism": "Meat and fish contain something that boosts plant iron uptake; egg does not share this effect.",
+   "category": "no meaningful demonstrated benefit",
+   "effect": "Meat, fish and chicken raised plant iron absorption 2 to 4 times in test meals; egg, milk and cheese did not.",
+   "isReal": "unclear",
+   "clinicallyMeaningful": "unknown",
+   "meaningNote": "Old tests conflict on whether egg lowers iron uptake. No adult trial of iron stores was found.",
+   "quantityTiming": "No amount or timing rule is supported.",
+   "adverse": "Relying on eggs for iron could leave a low intake unnoticed.",
+   "relevance": "Central for someone eating eggs and vegetables; whether meat or fish is eaten needs asking.",
+   "recommendation": "Keep eggs for protein and add a vitamin C food to egg and dal meals.",
+   "evidence": "context-dependent",
+   "humanData": true,
+   "refs": [
+    "cook-1976",
+    "thankachan-2008"
+   ]
+  },
+  {
+   "id": "dairy-iron",
+   "foodA": "Milk, curd, paneer or calcium tablets",
+   "foodB": "Iron-rich plant meal",
+   "mechanism": "Calcium interferes with iron uptake through the gut wall.",
+   "category": "reduced absorption",
+   "effect": "High calcium intake lowered short-term iron absorption by 5.6 percentage points. Haemoglobin did not fall.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "sometimes",
+   "meaningNote": "Small for most people. It may matter when iron stores are low.",
+   "quantityTiming": "Only if iron is low: have dairy or calcium tablets at a different meal from the main iron source.",
+   "adverse": "Cutting out dairy to protect iron could lower calcium and protein intake.",
+   "relevance": "Dairy acceptance and ferritin are unknown.",
+   "recommendation": "Do not avoid curd with dal or rice. Separate them only if a blood test shows low iron.",
+   "evidence": "context-dependent",
+   "humanData": true,
+   "refs": [
+    "abioye-2021",
+    "hurrell-2003"
+   ]
+  },
+  {
+   "id": "curd-lactose",
+   "foodA": "Curd (dahi) with live cultures",
+   "foodB": "Lactose, the sugar in milk",
+   "mechanism": "Bacteria in curd bring their own lactose-splitting enzyme, which keeps working in the gut.",
+   "category": "improved digestion",
+   "effect": "With 18 g lactose, yogurt gave about one third of the breath hydrogen seen with milk, and fewer reports of gas or diarrhoea.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "sometimes",
+   "meaningNote": "Useful only for people who react to milk.",
+   "quantityTiming": "A small bowl with a meal, eaten unheated, because heat kills the cultures.",
+   "adverse": "Not suitable with milk allergy.",
+   "relevance": "Dairy acceptance and lactose tolerance are unknown.",
+   "recommendation": "If milk upsets the stomach, try plain unsweetened curd first.",
+   "evidence": "established",
+   "humanData": true,
+   "refs": [
+    "kolars-1984",
+    "marco-2021"
+   ]
+  },
+  {
+   "id": "spinach-calcium",
+   "foodA": "Spinach (palak)",
+   "foodB": "Calcium in the same leaves",
+   "mechanism": "Oxalate in spinach binds calcium into a form the gut cannot take up.",
+   "category": "reduced absorption",
+   "effect": "Adults absorbed 5.1% of the calcium in spinach against 27.6% of the calcium in milk.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "yes",
+   "meaningNote": "Spinach should not be counted toward daily calcium. It is still a useful vegetable.",
+   "quantityTiming": "Tested with 200 mg calcium from each food.",
+   "adverse": "Anyone with past kidney stones or kidney disease should ask a doctor about high-oxalate leaves and green juices.",
+   "relevance": "Relevant to bone goals, more so if dairy is not eaten.",
+   "recommendation": "For calcium use milk, curd or lower-oxalate greens such as methi and drumstick. Enjoy palak for variety.",
+   "evidence": "established",
+   "humanData": true,
+   "refs": [
+    "heaney-1988",
+    "radek-2008"
+   ]
+  },
+  {
+   "id": "legume-gas",
+   "foodA": "Beans, chana and other pulses",
+   "foodB": "Gut bacteria of someone not used to them",
+   "mechanism": "Colon bacteria ferment fibre and sugars that the small intestine cannot digest, which makes gas.",
+   "category": "improved tolerance",
+   "effect": "In week 1, 45% to 50% reported more gas with pinto beans and 19% with black-eyed peas. One trial saw 6% by week 2, another 20% at week 12.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "yes",
+   "meaningNote": "Of those who noticed more gas, at least 70% felt it had settled by week 2 or 3.",
+   "quantityTiming": "Trials used half a cup a day for 8 to 12 weeks. Build up over a few weeks.",
+   "adverse": "Severe pain, weight loss, fever or blood in stool is not normal bean gas; see a doctor.",
+   "relevance": "Pulses are a key protein for this diet; current intake and gut symptoms are unknown.",
+   "recommendation": "Start with half a cup or less a day, try chawli (black-eyed peas) first, and increase slowly.",
+   "evidence": "established",
+   "humanData": true,
+   "refs": [
+    "winham-2011",
+    "kiela-2016"
+   ]
+  },
+  {
+   "id": "cooled-rice",
+   "foodA": "Cooked rice",
+   "foodB": "Chilling, then eating it cold or reheated",
+   "mechanism": "Some cooked starch re-forms into resistant starch, which escapes digestion in the small intestine.",
+   "category": "no meaningful demonstrated benefit",
+   "effect": "Resistant starch rose from 0.64 to 1.65 g per 100 g. One trial found a lower glucose response; a larger one found none.",
+   "isReal": "unclear",
+   "clinicallyMeaningful": "unknown",
+   "meaningNote": "The starch gain is small, and the food safety risk of rice left warm is real.",
+   "quantityTiming": "Chill within 2 hours of cooking. The trial chilled rice for 24 hours at 4 °C.",
+   "adverse": "Bacillus cereus spores survive cooking and grow in rice kept at 15 to 50 °C. Rice left out can cause food poisoning.",
+   "relevance": "Room temperature in this region falls in the growth range.",
+   "recommendation": "Do not cool rice for health. Refrigerate leftovers within 2 hours, or keep rice above 63 °C.",
+   "evidence": "preliminary",
+   "humanData": true,
+   "refs": [
+    "sonia-2015",
+    "wolever-2021",
+    "gilbert-1974"
+   ]
+  },
+  {
+   "id": "tea-egg-protein",
+   "foodA": "Strong black tea",
+   "foodB": "Egg protein",
+   "mechanism": "Tea polyphenols appear to bind egg protein and make it harder to digest.",
+   "category": "reduced absorption",
+   "effect": "Digestibility of egg essential amino acids fell by 17% on average, 12% for leucine and 22% for lysine.",
+   "isReal": "likely",
+   "clinicallyMeaningful": "unknown",
+   "meaningNote": "Five people and a tea dose equal to about six 100 mL cups. Muscle gain was not measured.",
+   "quantityTiming": "Tea was sipped with the meal. A safe gap was not tested.",
+   "adverse": "Only digestibility was studied, not health effects.",
+   "relevance": "Eggs are a main protein here, so this is easy to avoid; tea habit is unknown.",
+   "recommendation": "Have tea between meals rather than with the main egg meal. Milk tea has not been tested.",
+   "evidence": "preliminary",
+   "humanData": true,
+   "refs": [
+    "kashyap-2019b"
+   ]
+  },
+  {
+   "id": "vegetables-first",
+   "foodA": "Vegetables eaten first",
+   "foodB": "Rice, roti or other starch eaten last",
+   "mechanism": "Food arriving before the starch may slow the release of its glucose.",
+   "category": "altered metabolic response",
+   "effect": "Glucose was 1.21 mmol/L lower at 30 minutes and 0.52 lower at 60, but 0.24 mmol/L higher at 120 minutes.",
+   "isReal": "likely",
+   "clinicallyMeaningful": "unknown",
+   "meaningNote": "Certainty is very low. In prediabetes, 16 weeks of similar advice did not beat standard counselling.",
+   "quantityTiming": "Vegetables first, starch last, in the same sitting. No best gap is established.",
+   "adverse": "People using insulin or glucose-lowering medicine should ask their doctor first, because glucose timing changes.",
+   "relevance": "A normal check-up was reported but not seen; no South Asian trial was found.",
+   "recommendation": "Try it if it feels natural. Skip it if it makes meals harder.",
+   "evidence": "context-dependent",
+   "humanData": true,
+   "refs": [
+    "kampmann-gongoll-2026",
+    "shukla-2023"
+   ]
+  },
+  {
+   "id": "fat-vitamins-dek",
+   "foodA": "Greens (vitamins E and K) or a prescribed vitamin D dose",
+   "foodB": "Some fat in the same meal",
+   "mechanism": "These vitamins travel with bile and fat droplets to the gut wall.",
+   "category": "improved absorption",
+   "effect": "A meal with fat gave a 32% higher vitamin D3 level at 12 hours than a fat-free meal. Vitamins E and K from salad rose with oil.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "sometimes",
+   "meaningNote": "A higher early level may not mean better long-term vitamin D status; trials disagree.",
+   "quantityTiming": "The vitamin D test meal had 30% of calories as fat.",
+   "adverse": "The trial used a single 50,000 IU test dose. Do not copy it without a doctor.",
+   "relevance": "Vitamin D status is unknown; ask a doctor about a blood test before taking any dose.",
+   "recommendation": "Eat greens with a little oil, and take any prescribed vitamin D with a normal meal.",
+   "evidence": "context-dependent",
+   "humanData": true,
+   "refs": [
+    "dawson-hughes-2015",
+    "white-2017",
+    "kiela-2016"
+   ]
+  },
+  {
+   "id": "turmeric-pepper",
+   "foodA": "Turmeric (haldi)",
+   "foodB": "Black pepper",
+   "mechanism": "Piperine from pepper slows the breakdown of curcumin in the gut wall and liver.",
+   "category": "increased bioavailability",
+   "effect": "With 20 mg piperine added to 2 g curcumin, curcumin bioavailability rose by 2,000%, from almost nothing and mainly within an hour.",
+   "isReal": "yes",
+   "clinicallyMeaningful": "unknown",
+   "meaningNote": "Tested only at supplement doses. No health benefit is shown for kitchen amounts.",
+   "quantityTiming": "No useful kitchen dose is established.",
+   "adverse": "Turmeric products have been linked to liver injury: ten US cases, one death. Three of seven tested products also contained piperine.",
+   "relevance": "Normal cooking use is fine; supplement and medicine use are unknown.",
+   "recommendation": "Use both as spices. Avoid curcumin and piperine supplements unless a doctor agrees.",
+   "evidence": "context-dependent",
+   "humanData": true,
+   "refs": [
+    "shoba-1998",
+    "halegoua-demarzio-2023"
+   ]
+  },
+  {
+   "id": "mustard-cabbage",
+   "foodA": "Cooked broccoli, cabbage or cauliflower",
+   "foodB": "Raw ground mustard seed",
+   "mechanism": "Mustard supplies the enzyme that cooking destroys, so more sulforaphane can form.",
+   "category": "increased bioavailability",
+   "effect": "Adding 1 g mustard powder to 200 g cooked broccoli raised the urine marker from 9.8 to 44.7 micromol per g creatinine.",
+   "isReal": "likely",
+   "clinicallyMeaningful": "unknown",
+   "meaningNote": "No health benefit has been shown. Cabbage and cauliflower were not tested.",
+   "quantityTiming": "About 1 g powder per 200 g vegetable, added after cooking.",
+   "adverse": "Avoid with mustard allergy. Frying the mustard in tadka may destroy the enzyme.",
+   "relevance": "Cheap option for someone who eats many vegetables; allergy status is unknown.",
+   "recommendation": "Optional. Sprinkle a little ground mustard on cooked cabbage or broccoli just before eating.",
+   "evidence": "preliminary",
+   "humanData": true,
+   "refs": [
+    "okunade-2018"
+   ]
+  },
+  {
+   "id": "onion-garlic-grains",
+   "foodA": "Onion or garlic",
+   "foodB": "Grains and pulses",
+   "mechanism": "Sulphur compounds may help iron and zinc stay available during digestion.",
+   "category": "no meaningful demonstrated benefit",
+   "effect": "In a simulated gut, available iron rose 9% to 66% in cereals and 10% to 73% in pulses.",
+   "isReal": "unclear",
+   "clinicallyMeaningful": "unknown",
+   "meaningNote": "No human study was found, so a real effect on iron or zinc is not confirmed.",
+   "quantityTiming": "The test used 0.25 to 0.5 g garlic or 1.5 to 3 g onion per 10 g grain.",
+   "adverse": "None studied.",
+   "relevance": "Already common in Indian cooking; skipping them is no proven nutritional loss.",
+   "recommendation": "Use for flavour, not as a mineral strategy.",
+   "evidence": "theoretical",
+   "humanData": false,
+   "refs": [
+    "gautam-2010"
+   ]
+  }
+ ],
+ "processing": [
+  {
+   "method": "Soaking",
+   "foods": "Rajma, chana, whole moong and other whole pulses",
+   "whatChanges": "Softens the seed and washes out some lectin when the water is poured away.",
+   "humanEvidence": "No trial isolated soaking. Digestibility tests in Indian adults used pulses soaked 12 hours, then pressure cooked.",
+   "labEvidence": null,
+   "howTo": "Soak 10 to 12 hours in plenty of water, drain, then cook in fresh water.",
+   "safety": "Soaking alone does not make rajma safe. Pour away the water and never eat soaked beans raw.",
+   "refs": [
+    "watier-grillot-2023",
+    "kashyap-2019"
+   ]
+  },
+  {
+   "method": "Sprouting",
+   "foods": "Moong, chana, finger millet",
+   "whatChanges": "Lowers tannins and frees more iron, but zinc can become less available.",
+   "humanEvidence": "No human trial of mineral absorption from sprouted pulses was found.",
+   "labEvidence": "After 48 hours available iron rose 62% in green gram, 39% in chickpea and 20% in finger millet. Zinc fell 44% in green gram and 38% in finger millet.",
+   "howTo": "Sprout in clean equipment, refrigerate once sprouted, then steam or cook until hot throughout.",
+   "safety": "Raw sprouts are linked to more than 60 outbreaks since 1988, mostly Salmonella and harmful E. coli. Cook them.",
+   "refs": [
+    "hemalatha-2007",
+    "miyahira-2021"
+   ]
+  },
+  {
+   "method": "Fermentation",
+   "foods": "Idli, dosa and dhokla batters; bread; curd",
+   "whatChanges": "Microbes break down phytate and tannins in idli and dosa batter.",
+   "humanEvidence": "Short tests mostly favour low-phytate bread for iron uptake, but longer trials did not raise iron stores. No trial of idli or dosa was found.",
+   "labEvidence": "Available zinc rose 71% and iron 277% in idli batter, and 50% and 127% in dosa batter. Dhokla batter showed no gain.",
+   "howTo": "Ferment until risen and mildly sour, refrigerate, then steam or cook fully. No tested time is given here.",
+   "safety": "Discard batter with mould or a rotten smell. Cooked idli and dosa should not be counted as probiotic foods.",
+   "refs": [
+    "hemalatha-2007",
+    "nikolaou-2026",
+    "marco-2021"
+   ]
+  },
+  {
+   "method": "Pressure cooking",
+   "foods": "Rajma, chana and other whole pulses",
+   "whatChanges": "High wet heat softens the seed and destroys bean lectin.",
+   "humanEvidence": "After a 12-hour soak and 12 to 15 minutes of pressure cooking, adults digested 63% to 75% of essential amino acids from moong, yellow pea and chickpea.",
+   "labEvidence": null,
+   "howTo": "Study times were 12 to 15 minutes for chickpea, pea and moong; rajma may need longer. If boiling rajma, keep at 100 °C for at least 30 minutes.",
+   "safety": "Raw or undercooked rajma contains phytohaemagglutinin, which causes vomiting, diarrhoea and stomach pain within hours. Never use a slow cooker or low oven for raw rajma.",
+   "refs": [
+    "watier-grillot-2023",
+    "kashyap-2019"
+   ]
+  },
+  {
+   "method": "Dehulling",
+   "foods": "Moong and other pulses sold as skinless dal",
+   "whatChanges": "Removes the skin, which holds compounds that hinder protein digestion.",
+   "humanEvidence": "Digestibility of moong essential amino acids rose from 63.2% whole to 70.9% dehulled in six Indian adults.",
+   "labEvidence": null,
+   "howTo": "Use yellow moong dal when digestion is sensitive or protein matters most; use whole moong at other times.",
+   "safety": "No special risk found. Cook until soft.",
+   "refs": [
+    "kashyap-2019"
+   ]
+  },
+  {
+   "method": "Cooking vegetables with a little oil",
+   "foods": "Tomato, carrot, pumpkin, spinach and other coloured vegetables",
+   "whatChanges": "Oil helps carry carotenoids into the body, while some vitamin C is lost to heat and water.",
+   "humanEvidence": "Tomatoes cooked with 25 mL olive oil raised blood trans-lycopene by 82% in 5 days; without oil it did not change.",
+   "labEvidence": "Boiling lost 10% to 71% of vitamin C; microwaving kept over 90%.",
+   "howTo": "Cook briefly in little water with about 4 to 8 g oil per person. Add lemon or raw salad for vitamin C.",
+   "safety": "Extra oil adds calories. Wash raw salad vegetables well.",
+   "refs": [
+    "fielding-2005",
+    "white-2017",
+    "razzak-2023"
+   ]
+  },
+  {
+   "method": "Cooling starch",
+   "foods": "Cooked rice",
+   "whatChanges": "Some starch re-forms into resistant starch.",
+   "humanEvidence": "Trials conflict: 15 adults had a lower glucose response after rice was chilled and reheated; 40 adults showed no difference between cold and hot rice.",
+   "labEvidence": "Resistant starch rose from 0.64 to 1.65 g per 100 g after 24 hours at 4 °C and reheating.",
+   "howTo": "For storage, not health: cool quickly and refrigerate within 2 hours of cooking.",
+   "safety": "Bacillus cereus spores survive boiling and grow fastest at 30 to 37 °C. Never store rice at 15 to 50 °C. Throw away rice left out overnight.",
+   "refs": [
+    "sonia-2015",
+    "wolever-2021",
+    "gilbert-1974"
+   ]
+  }
+ ],
+ "digestion": [
+  {
+   "stage": "Mouth",
+   "where": "Mouth",
+   "typicalTime": "Not given in the sources used",
+   "whatHappens": "Saliva contains amylase, which starts breaking down starch. A little fat digestion also begins.",
+   "absorbedHere": "Almost nothing",
+   "practicalNote": "Chew pulses, nuts and whole grains well.",
+   "refs": [
+    "kiela-2016"
+   ]
+  },
+  {
+   "stage": "Stomach",
+   "where": "Stomach",
+   "typicalTime": "2 to 5 hours to empty",
+   "whatHappens": "Acid switches on pepsin, which starts cutting protein into smaller pieces.",
+   "absorbedHere": "Very little food",
+   "practicalNote": "A meal can take hours to leave the stomach, so allow time before hard training.",
+   "refs": [
+    "kiela-2016",
+    "lee-2014"
+   ]
+  },
+  {
+   "stage": "Upper small intestine",
+   "where": "Duodenum",
+   "typicalTime": "Part of the 2 to 6 hours in the small intestine",
+   "whatHappens": "Pancreatic enzymes digest starch, protein and fat. Bile helps fat form tiny droplets.",
+   "absorbedHere": "Iron, once changed to its absorbable form, helped by vitamin C",
+   "practicalNote": "Lemon, tea, milk and phytate act on iron here, so what is eaten together matters.",
+   "refs": [
+    "kiela-2016",
+    "lee-2014"
+   ]
+  },
+  {
+   "stage": "Small intestine wall",
+   "where": "Along the small intestine",
+   "typicalTime": "Part of the 2 to 6 hours in the small intestine",
+   "whatHappens": "Enzymes on the gut wall finish splitting sugars and small protein pieces.",
+   "absorbedHere": "Most sugars, amino acids, fats and fat-soluble vitamins",
+   "practicalNote": "If lactase is low, lactose passes on undigested. That is why milk can cause gas and curd often causes less.",
+   "refs": [
+    "kiela-2016",
+    "kolars-1984",
+    "lee-2014"
+   ]
+  },
+  {
+   "stage": "End of the small intestine",
+   "where": "Ileum",
+   "typicalTime": "Part of the 2 to 6 hours in the small intestine",
+   "whatHappens": "Vitamin B12, bound to intrinsic factor from the stomach, meets its receptor.",
+   "absorbedHere": "Vitamin B12",
+   "practicalNote": "B12 comes mainly from animal foods, including eggs. Someone eating few of them should ask a doctor about a B12 test.",
+   "refs": [
+    "kiela-2016",
+    "lee-2014"
+   ]
+  },
+  {
+   "stage": "Large intestine",
+   "where": "Colon",
+   "typicalTime": "10 to 59 hours",
+   "whatHappens": "Bacteria ferment fibre and undigested carbohydrate into short-chain fatty acids and gas.",
+   "absorbedHere": "About 1.5 litres of fluid a day, salts and short-chain fatty acids",
+   "practicalNote": "Extra gas from pulses usually eases within a few weeks, though not for everyone.",
+   "refs": [
+    "kiela-2016",
+    "lee-2014",
+    "winham-2011"
+   ]
+  },
+  {
+   "stage": "Whole journey",
+   "where": "Mouth to toilet",
+   "typicalTime": "10 to 73 hours",
+   "whatHappens": "The gut handles 8 to 10 litres of fluid a day and loses only about 100 mL in stool.",
+   "absorbedHere": "Depends on the food, its preparation and the person",
+   "practicalNote": "Wide ranges are normal. See a doctor for blood in stool, weight loss, persistent diarrhoea or a lasting change in bowel habit.",
+   "refs": [
+    "kiela-2016",
+    "lee-2014"
+   ]
+  }
+ ],
+ "supplements": [
+  {
+   "id": "creatine-monohydrate",
+   "name": "Creatine monohydrate",
+   "group": "Muscle and strength",
+   "category": "A",
+   "categoryReason": "Tested in 61 lifting trials, cheap and simple to dose, though part of the gain is water.",
+   "whatItDoes": "Lets muscle repeat short, hard efforts.",
+   "mechanism": "Raises creatine stores in muscle, which helps remake fast energy.",
+   "humanEvidence": "Fat-free mass rose about 1.4 kg more than without it. One 2025 trial found the lean gain came in week one, before training.",
+   "outcomes": {
+    "muscle": "small",
+    "strength": "small",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Usually synthetic and free of meat, dairy and egg. Check the capsule shell.",
+   "dose": "3 to 5 g a day, any time. The two trials cited used 5 g with no loading phase.",
+   "risks": "Early weight gain from water. A 12-week trial in men found no hair change; longer effects are unknown.",
+   "interactions": "Kidney disease: ask a doctor before using any protein or creatine product.",
+   "monitoring": "Tell the doctor before a kidney test: creatinine rises without a fall in measured filtration.",
+   "whenStopped": "The extra water weight fades. No taper is needed.",
+   "necessity": "useful option",
+   "foodFirst": "Eggs and vegetables supply little creatine, so food alone will not match the trial dose.",
+   "refs": [
+    "ashtarylarky-2025",
+    "desai-2025",
+    "almeida-2026",
+    "lak-2025",
+    "jagim-2019"
+   ]
+  },
+  {
+   "id": "whey-concentrate",
+   "name": "Whey concentrate",
+   "group": "Muscle and strength",
+   "category": "B",
+   "categoryReason": "Works as protein, but only fills a gap that food leaves.",
+   "whatItDoes": "Adds protein in a small, quick serving.",
+   "mechanism": "Supplies all essential amino acids for muscle repair.",
+   "humanEvidence": "Protein supplements added about 0.3 kg fat-free mass, with no more gain past about 1.6 g per kg a day.",
+   "outcomes": {
+    "muscle": "small",
+    "strength": "small",
+    "recovery": "unclear",
+    "health": "small"
+   },
+   "dietFit": "Dairy derived and contains lactose. Not suitable with milk allergy.",
+   "dose": "Only the shortfall, often 20 to 30 g protein a day.",
+   "risks": "Label errors, bloating with lactose intolerance. A whey trial in acne found no worsening.",
+   "interactions": "Kidney disease: ask a doctor before using any protein or creatine product.",
+   "monitoring": "Check total daily protein, digestion and skin.",
+   "whenStopped": "Nothing changes if food protein stays adequate.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Use eggs, pulses and soy foods first; add powder only if the total stays low.",
+   "refs": [
+    "morton-2018",
+    "philips-2025",
+    "sompochpruetikul-2024"
+   ]
+  },
+  {
+   "id": "whey-isolate",
+   "name": "Whey isolate",
+   "group": "Muscle and strength",
+   "category": "B",
+   "categoryReason": "Same role as concentrate. No evidence opened here shows it builds more muscle.",
+   "whatItDoes": "Adds protein with less lactose and fat.",
+   "mechanism": "Supplies all essential amino acids for muscle repair.",
+   "humanEvidence": "Protein supplement trials support total daily protein. A benefit of isolate over concentrate was not confirmed.",
+   "outcomes": {
+    "muscle": "small",
+    "strength": "small",
+    "recovery": "unclear",
+    "health": "small"
+   },
+   "dietFit": "Dairy derived, lower in lactose. Not suitable with milk allergy.",
+   "dose": "Only the shortfall, often 20 to 30 g protein a day.",
+   "risks": "Higher price, and label errors still occur.",
+   "interactions": "Kidney disease: ask a doctor before using any protein or creatine product.",
+   "monitoring": "Check total daily protein, digestion and skin.",
+   "whenStopped": "Nothing changes if food protein stays adequate.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Food first. Isolate mainly suits someone who eats dairy but reacts to lactose.",
+   "refs": [
+    "morton-2018",
+    "philips-2025"
+   ]
+  },
+  {
+   "id": "soy-isolate",
+   "name": "Soy protein isolate",
+   "group": "Muscle and strength",
+   "category": "B",
+   "categoryReason": "Matches milk protein for muscle, if soy is acceptable.",
+   "whatItDoes": "Adds dairy-free protein.",
+   "mechanism": "A plant protein that supplies the essential amino acids.",
+   "humanEvidence": "Across 17 trials soy and milk protein gave the same muscle mass.",
+   "outcomes": {
+    "muscle": "small",
+    "strength": "small",
+    "recovery": "unclear",
+    "health": "small"
+   },
+   "dietFit": "Plant based and dairy free. Not suitable with soy allergy.",
+   "dose": "Only the shortfall, often 20 to 30 g protein a day.",
+   "risks": "Soy allergy. Brand quality in India varies.",
+   "interactions": "Thyroid tablets: ask the doctor about timing with soy products.",
+   "monitoring": "Check total daily protein, digestion and skin.",
+   "whenStopped": "Nothing changes if food protein stays adequate.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Tofu, soy chunks and other pulses can cover the same gap.",
+   "refs": [
+    "reid-mccann-2025",
+    "morton-2018"
+   ]
+  },
+  {
+   "id": "pea-mixed-plant",
+   "name": "Pea or mixed plant protein",
+   "group": "Muscle and strength",
+   "category": "B",
+   "categoryReason": "Reasonable without dairy or soy, but less tested.",
+   "whatItDoes": "Adds dairy-free and soy-free protein.",
+   "mechanism": "Blends combine plants so that amino acids complement each other.",
+   "humanEvidence": "Some single non-soy proteins (rice, oat, chia, potato) gave less muscle than animal protein in 5 trials. Strength did not differ.",
+   "outcomes": {
+    "muscle": "small",
+    "strength": "small",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Plant based. Check for soy or dairy added to blends.",
+   "dose": "Only the shortfall, often 25 to 30 g protein a day.",
+   "risks": "Metals and label errors have been found in Indian powders.",
+   "interactions": "Kidney disease: ask a doctor before using any protein or creatine product.",
+   "monitoring": "Check total daily protein, digestion and skin.",
+   "whenStopped": "Nothing changes if food protein stays adequate.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Eggs plus dal, chana and soy foods usually do this job.",
+   "refs": [
+    "reid-mccann-2025",
+    "morton-2018",
+    "philips-2025"
+   ]
+  },
+  {
+   "id": "egg-white-powder",
+   "name": "Egg white powder",
+   "group": "Muscle and strength",
+   "category": "B",
+   "categoryReason": "Good protein that fits the diet, with little direct testing.",
+   "whatItDoes": "Adds dairy-free animal protein.",
+   "mechanism": "Supplies all essential amino acids for muscle repair.",
+   "humanEvidence": "No egg-white trial is cited here. The case rests on general protein supplement trials.",
+   "outcomes": {
+    "muscle": "small",
+    "strength": "small",
+    "recovery": "unclear",
+    "health": "small"
+   },
+   "dietFit": "Egg derived, so it fits this diet. Not suitable with egg allergy.",
+   "dose": "Only the shortfall, often 20 to 25 g protein a day.",
+   "risks": "Egg allergy. Use pasteurised powder.",
+   "interactions": "Kidney disease: ask a doctor before using any protein or creatine product.",
+   "monitoring": "Check total daily protein, digestion and skin.",
+   "whenStopped": "Nothing changes if food protein stays adequate.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Whole eggs are cheaper and bring more nutrients.",
+   "refs": [
+    "morton-2018"
+   ]
+  },
+  {
+   "id": "vitamin-d3",
+   "name": "Vitamin D3",
+   "group": "Nutritional adequacy",
+   "category": "B",
+   "categoryReason": "Food gives almost none, and office work limits sun. A daily 600 IU is a simple, safe default; more needs a test.",
+   "whatItDoes": "Helps the body absorb calcium for bone.",
+   "mechanism": "Acts as a hormone that controls calcium.",
+   "humanEvidence": "A 2024 guideline advises healthy adults under 75 against doses above the standard intake to prevent disease.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "small"
+   },
+   "dietFit": "Often from sheep wool; lichen-based vegan versions exist.",
+   "dose": "About 600 IU a day if diet and sun fall short. Upper limit 4,000 IU unless a doctor decides.",
+   "risks": "Long high dosing can raise blood calcium.",
+   "interactions": "Kidney stones, high calcium or kidney disease: see a doctor first.",
+   "monitoring": "No routine test advised. Test if a doctor finds a reason, such as bone pain.",
+   "whenStopped": "Levels fall slowly. No taper is needed.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Eggs give some; brief sun and fortified foods add more.",
+   "refs": [
+    "demay-2024",
+    "ross-2011"
+   ]
+  },
+  {
+   "id": "vitamin-b12",
+   "name": "Vitamin B12",
+   "group": "Nutritional adequacy",
+   "category": "B",
+   "categoryReason": "Your menu meets the allowance on paper, but egg B12 is absorbed poorly. Test once, then decide.",
+   "whatItDoes": "Supports blood and nerves.",
+   "mechanism": "Needed to make red cells and maintain nerves.",
+   "humanEvidence": "In a year-long trial near Pune, deficiency fell from about 48% to 6% on 2 micrograms and 2% on 10 micrograms a day.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "yes"
+   },
+   "dietFit": "Tablets are usually made by bacteria. Check the capsule shell.",
+   "dose": "2 to 10 micrograms a day as cover. A proven deficiency needs a dose set by a doctor.",
+   "risks": "Few known at these doses.",
+   "interactions": "None confirmed in the sources opened. Ask a pharmacist if you take medicines.",
+   "monitoring": "Blood B12 once, then as advised. Numbness or tingling needs a doctor.",
+   "whenStopped": "Levels fall again if the diet stays low.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Eggs and dairy supply B12; plants do not reliably.",
+   "refs": [
+    "deshmukh-2010"
+   ]
+  },
+  {
+   "id": "iron",
+   "name": "Iron",
+   "group": "Nutritional adequacy",
+   "category": "B",
+   "categoryReason": "Right for proven deficiency, risky as a guess.",
+   "whatItDoes": "Restores low iron stores.",
+   "mechanism": "Iron carries oxygen in blood.",
+   "humanEvidence": "Vegetarian needs are set 1.8 times higher. No muscle benefit without deficiency was confirmed here.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Usually plant-suitable salts; check capsules.",
+   "dose": "Only a dose set after ferritin and blood count. Upper limit 45 mg a day without medical advice.",
+   "risks": "Constipation, nausea, zinc blocking. Overdose can kill, so lock away from children.",
+   "interactions": "Thyroid tablets: keep 4 hours apart. Inherited iron overload: avoid.",
+   "monitoring": "Ferritin and haemoglobin before and after.",
+   "whenStopped": "Finish the course a doctor sets, then retest.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Pulses and greens with a vitamin C food; tea away from meals.",
+   "refs": [
+    "ods-iron-2014"
+   ]
+  },
+  {
+   "id": "calcium",
+   "name": "Calcium",
+   "group": "Nutritional adequacy",
+   "category": "B",
+   "categoryReason": "Helps only if food leaves a gap.",
+   "whatItDoes": "Supplies material for bone.",
+   "mechanism": "Calcium is the main mineral in bone.",
+   "humanEvidence": "Needs at 19 to 30 are 1,000 mg a day. A benefit of tablets on top of enough food was not confirmed.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "small"
+   },
+   "dietFit": "Mineral salts; some come from shells.",
+   "dose": "Only the gap below 1,000 mg a day. Total upper limit 2,500 mg.",
+   "risks": "Constipation, and stones at high intake.",
+   "interactions": "Kidney stones or thyroid tablets: ask a doctor first.",
+   "monitoring": "Estimate intake from food once.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Ragi, calcium-set tofu, greens, and dairy if eaten.",
+   "refs": [
+    "ross-2011"
+   ]
+  },
+  {
+   "id": "magnesium",
+   "name": "Magnesium",
+   "group": "Nutritional adequacy",
+   "category": "C",
+   "categoryReason": "Little proof of benefit when food intake is enough.",
+   "whatItDoes": "Corrects a low intake.",
+   "mechanism": "Used by many enzymes in muscle and nerve.",
+   "humanEvidence": "A zinc and magnesium mix did nothing for strength or muscle in 42 trained men. Sleep and cramp claims were not confirmed.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Mineral salt; check the capsule shell.",
+   "dose": "Not needed by default. Stay under 350 mg a day from tablets.",
+   "risks": "Loose stools; poisoning with poor kidneys.",
+   "interactions": "Some antibiotics and bisphosphonates: separate by hours. Kidney disease: avoid.",
+   "monitoring": "None if healthy.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "unnecessary",
+   "foodFirst": "Seeds, nuts, pulses, millets and greens.",
+   "refs": [
+    "ods-magnesium-2026",
+    "wilborn-2004"
+   ]
+  },
+  {
+   "id": "zinc",
+   "name": "Zinc",
+   "group": "Nutritional adequacy",
+   "category": "C",
+   "categoryReason": "Fixes a shortage; does not boost hormones or muscle.",
+   "whatItDoes": "Corrects a low intake.",
+   "mechanism": "Used in immune cells and tissue repair.",
+   "humanEvidence": "ZMA, a zinc and magnesium mix, did not change hormones or strength in 42 trained men.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Mineral salt; check the capsule shell.",
+   "dose": "Only for a real gap, near 8 to 11 mg a day. Upper limit 40 mg.",
+   "risks": "50 mg or more for weeks can block copper; long excess harms nerves.",
+   "interactions": "Some antibiotics: 2 hours before or 4 to 6 hours after. Penicillamine: 1 hour apart.",
+   "monitoring": "None at food-level doses.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "only after testing or a diet gap",
+   "foodFirst": "Pulses, seeds, nuts, eggs; soak or ferment grains.",
+   "refs": [
+    "ods-zinc-2026",
+    "wilborn-2004"
+   ]
+  },
+  {
+   "id": "omega-3-algal",
+   "name": "Omega-3 (algal)",
+   "group": "Nutritional adequacy",
+   "category": "C",
+   "categoryReason": "A fish-free source, but benefit in healthy young adults is not confirmed.",
+   "whatItDoes": "Supplies DHA and EPA.",
+   "mechanism": "These fats become part of cell membranes.",
+   "humanEvidence": "In older heart patients, over 1 g a day raised irregular heartbeat by 49%. No muscle benefit was confirmed.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "unclear",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Algal oil is fish free; most other capsules are fish derived.",
+   "dose": "Optional. If used, keep DHA plus EPA well under 1 g a day.",
+   "risks": "Irregular heartbeat at higher doses.",
+   "interactions": "Heart rhythm problems or blood thinners: ask a doctor first.",
+   "monitoring": "Report palpitations.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "unnecessary",
+   "foodFirst": "Flax, chia, walnuts and eggs.",
+   "refs": [
+    "gencer-2021"
+   ]
+  },
+  {
+   "id": "caffeine",
+   "name": "Caffeine",
+   "group": "Training performance",
+   "category": "B",
+   "categoryReason": "Works on the day, but timing decides whether sleep pays for it.",
+   "whatItDoes": "Gives a small lift in effort and alertness.",
+   "mechanism": "Blocks the signal that builds sleepiness.",
+   "humanEvidence": "Improves performance at 3 to 6 mg per kg, possibly from 2 mg per kg.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "small",
+    "recovery": "no",
+    "health": "unclear"
+   },
+   "dietFit": "Plant or synthetic.",
+   "dose": "About 145 to 215 mg an hour before training. Keep the day under 400 mg.",
+   "risks": "Poor sleep, anxiety, fast heartbeat.",
+   "interactions": "Heart rhythm problems, anxiety or pregnancy: ask a doctor first.",
+   "monitoring": "Sleep and resting heart rate.",
+   "whenStopped": "Headache and tiredness for a few days; cut down gradually.",
+   "necessity": "useful option",
+   "foodFirst": "Coffee or tea does the same job.",
+   "refs": [
+    "guest-2021",
+    "gardiner-2025a",
+    "jagim-2019"
+   ]
+  },
+  {
+   "id": "electrolytes",
+   "name": "Electrolytes",
+   "group": "Training performance",
+   "category": "B",
+   "categoryReason": "Useful for long, sweaty sessions, not for ordinary ones.",
+   "whatItDoes": "Replaces sodium lost in sweat.",
+   "mechanism": "Sodium helps the body hold the fluid you drink.",
+   "humanEvidence": "A heat consensus advises sodium in drinks only when exercise lasts over an hour.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "small"
+   },
+   "dietFit": "Mineral salts; check sugar content.",
+   "dose": "For over 1 hour in heat: 0.5 to 0.7 g sodium per litre.",
+   "risks": "Extra salt and sugar when not needed.",
+   "interactions": "High blood pressure, heart or kidney disease: ask a doctor first.",
+   "monitoring": "Weigh before and after a long session.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "unnecessary",
+   "foodFirst": "Water plus normal salted meals.",
+   "refs": [
+    "racinais-2015"
+   ]
+  },
+  {
+   "id": "beta-alanine",
+   "name": "Beta-alanine",
+   "group": "Training performance",
+   "category": "C",
+   "categoryReason": "Helps a narrow type of effort, and most pre-workouts underdose it.",
+   "whatItDoes": "May delay the burn in long, hard sets.",
+   "mechanism": "Raises carnosine, which buffers acid in muscle.",
+   "humanEvidence": "Pre-workouts averaged 2 g, half the 4 g daily minimum cited. A muscle gain was not confirmed.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "unclear",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Synthetic.",
+   "dose": "If used, at least 4 g a day, split into small doses.",
+   "risks": "Skin tingling.",
+   "interactions": "None confirmed in the sources opened. Ask a pharmacist if you take medicines.",
+   "monitoring": "None.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "unnecessary",
+   "foodFirst": "No food swap needed.",
+   "refs": [
+    "jagim-2019"
+   ]
+  },
+  {
+   "id": "citrulline",
+   "name": "Citrulline",
+   "group": "Training performance",
+   "category": "C",
+   "categoryReason": "Common in pre-workouts, with benefit for strength not confirmed.",
+   "whatItDoes": "Sold for blood flow and extra reps.",
+   "mechanism": "The body turns it into arginine, which widens blood vessels.",
+   "humanEvidence": "Found in 71% of pre-workouts surveyed, at 4 g on average. That survey did not test whether it works.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "unclear",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Synthetic or plant derived.",
+   "dose": "No dose is recommended here.",
+   "risks": "Unknown long-term effects at high doses.",
+   "interactions": "Blood pressure medicines: ask a doctor first.",
+   "monitoring": "None.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "unnecessary",
+   "foodFirst": "Watermelon contains some.",
+   "refs": [
+    "jagim-2019"
+   ]
+  },
+  {
+   "id": "bcaa-eaa",
+   "name": "BCAA or EAA powder",
+   "group": "Often marketed",
+   "category": "D",
+   "categoryReason": "Pays for amino acids that enough protein already supplies.",
+   "whatItDoes": "Sold for muscle and recovery.",
+   "mechanism": "BCAAs are three of the essential amino acids found in all protein.",
+   "humanEvidence": "Only 1 of 22 BCAA trials found a change in body composition. Soreness may fall.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "small",
+    "health": "no"
+   },
+   "dietFit": "Often fermented, sometimes from feathers or hair. Check the source.",
+   "dose": "None recommended.",
+   "risks": "Cost, sweeteners, and a false sense of enough protein.",
+   "interactions": "None confirmed in the sources opened. Ask a pharmacist if you take medicines.",
+   "monitoring": "None.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "unnecessary",
+   "foodFirst": "Any full serving of eggs, dal or soy.",
+   "refs": [
+    "julea-2025",
+    "morton-2018"
+   ]
+  },
+  {
+   "id": "multivitamin",
+   "name": "Multivitamin",
+   "group": "Often marketed",
+   "category": "C",
+   "categoryReason": "Covers small gaps, but is no substitute for a test or a better diet.",
+   "whatItDoes": "Adds small amounts of many nutrients.",
+   "mechanism": "Fills shortfalls if any exist.",
+   "humanEvidence": "A benefit for muscle or long life in healthy young adults was not confirmed here.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "May use gelatin or fish oil. Check the label.",
+   "dose": "At most one Indian daily allowance of each nutrient.",
+   "risks": "Stacking products can push vitamin A too high, which can cause hair shedding.",
+   "interactions": "Contains iron or calcium: keep 4 hours from thyroid tablets.",
+   "monitoring": "None.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "unnecessary",
+   "foodFirst": "Varied vegetables, pulses, eggs and grains.",
+   "refs": [
+    "almohanna-2019",
+    "fssai-faq-2020"
+   ]
+  },
+  {
+   "id": "probiotics",
+   "name": "Probiotics",
+   "group": "Often marketed",
+   "category": "C",
+   "categoryReason": "Results in healthy adults are inconclusive.",
+   "whatItDoes": "Adds live bacteria.",
+   "mechanism": "May act on the gut for as long as they are taken.",
+   "humanEvidence": "41 studies in athletes and healthy adults gave conflicting results.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Some strains are grown on dairy.",
+   "dose": "None recommended without a specific reason.",
+   "risks": "Gas and bloating.",
+   "interactions": "Weak immunity: only with a doctor.",
+   "monitoring": "Gut symptoms.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "unnecessary",
+   "foodFirst": "Curd if dairy is eaten, idli or dosa batter, and plenty of fibre.",
+   "refs": [
+    "heimer-2022"
+   ]
+  },
+  {
+   "id": "ashwagandha",
+   "name": "Ashwagandha",
+   "group": "Often marketed",
+   "category": "D",
+   "categoryReason": "Rare serious liver injury, and weak proof for muscle.",
+   "whatItDoes": "Sold for stress, sleep and strength.",
+   "mechanism": "Not established in people.",
+   "humanEvidence": "Three pooled strength trials (161 people) looked positive, but failed a stricter test. Makers funded or supplied all of them.",
+   "outcomes": {
+    "muscle": "unclear",
+    "strength": "unclear",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Plant based.",
+   "dose": "None recommended.",
+   "risks": "Jaundice and liver failure. Three of 8 Indian patients died; five of 8 had liver disease.",
+   "interactions": "Liver disease, pregnancy or thyroid problems: do not use.",
+   "monitoring": "Itching, dark urine or yellow eyes: stop and see a doctor the same day.",
+   "whenStopped": "Stop at once if symptoms appear.",
+   "necessity": "avoid",
+   "foodFirst": "Fix sleep timing, light and caffeine first.",
+   "refs": [
+    "philips-2023",
+    "lee-2026"
+   ]
+  },
+  {
+   "id": "curcumin-piperine",
+   "name": "Curcumin with piperine",
+   "group": "Often marketed",
+   "category": "D",
+   "categoryReason": "Linked to severe liver injury for no proven training gain.",
+   "whatItDoes": "Sold for joints and soreness.",
+   "mechanism": "Black pepper extract raises how much curcumin is absorbed.",
+   "humanEvidence": "Ten US liver injury cases: five admitted to hospital, one death. Black pepper extract was in 3 of 7 products tested.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Plant based.",
+   "dose": "None recommended.",
+   "risks": "Liver injury, usually 1 to 4 months after starting.",
+   "interactions": "Liver disease or regular medicines: do not use.",
+   "monitoring": "Yellow eyes or dark urine: stop and see a doctor the same day.",
+   "whenStopped": "Stop at once if symptoms appear.",
+   "necessity": "avoid",
+   "foodFirst": "Turmeric in cooking is fine.",
+   "refs": [
+    "halegoua-demarzio-2023"
+   ]
+  },
+  {
+   "id": "biotin",
+   "name": "Biotin",
+   "group": "Often marketed",
+   "category": "D",
+   "categoryReason": "Not backed for common hair loss, and it can distort blood tests.",
+   "whatItDoes": "Sold for hair and nails.",
+   "mechanism": "A B vitamin used in metabolism.",
+   "humanEvidence": "A review found no support for biotin in common hair loss. Deficiency is rare on a normal diet.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "no",
+    "health": "no"
+   },
+   "dietFit": "Check gummies for gelatin.",
+   "dose": "None recommended.",
+   "risks": "False laboratory results.",
+   "interactions": "Any blood test: tell the laboratory.",
+   "monitoring": "None.",
+   "whenStopped": "Stop before blood tests, as the laboratory advises.",
+   "necessity": "unnecessary",
+   "foodFirst": "Cooked eggs, nuts and pulses.",
+   "refs": [
+    "almohanna-2019"
+   ]
+  },
+  {
+   "id": "tribulus",
+   "name": "Tribulus and other \"testosterone boosters\"",
+   "group": "Often marketed",
+   "category": "D",
+   "categoryReason": "No confirmed benefit, and muscle products are among those most often adulterated.",
+   "whatItDoes": "Sold to raise testosterone.",
+   "mechanism": "No proven mechanism in healthy people.",
+   "humanEvidence": "A zinc and magnesium booster changed no hormone or strength measure in 42 trained men. Benefit from tribulus was not confirmed.",
+   "outcomes": {
+    "muscle": "no",
+    "strength": "no",
+    "recovery": "unclear",
+    "health": "unclear"
+   },
+   "dietFit": "Usually plant based.",
+   "dose": "None recommended.",
+   "risks": "Hidden steroids or stimulants.",
+   "interactions": "Prostate, heart or liver disease: do not use.",
+   "monitoring": "Low drive or fatigue that lasts: see a doctor for proper tests.",
+   "whenStopped": "No taper is needed.",
+   "necessity": "avoid",
+   "foodFirst": "Enough food, sleep and lifting.",
+   "refs": [
+    "wilborn-2004",
+    "jagim-2023"
+   ]
+  }
+ ],
+ "neverRecommend": [
+  {
+   "name": "Anabolic steroids",
+   "reason": "Users had 3 times the heart attack rate and 8.9 times the rate of heart muscle disease over about 11 years.",
+   "refs": [
+    "windfeld-2025"
+   ]
+  },
+  {
+   "name": "SARMs",
+   "reason": "Never approved in over 25 years. They lower testosterone and HDL cholesterol and can cause prolonged liver injury.",
+   "refs": [
+    "adolf-2026"
+   ]
+  },
+  {
+   "name": "Prohormones",
+   "reason": "Steroid-like compounds, sometimes undeclared. Hormones and steroids are not allowed in Indian supplements.",
+   "refs": [
+    "jagim-2023",
+    "fssai-faq-2020"
+   ]
+  },
+  {
+   "name": "Fat burners with undeclared stimulants",
+   "reason": "Weight-loss products are often adulterated. Sibutramine, a withdrawn drug, was found in 28% of 875 products in one review.",
+   "refs": [
+    "jagim-2023"
+   ]
+  },
+  {
+   "name": "Megadose vitamins",
+   "reason": "More is not better: excess vitamin A can shed hair, and high zinc can block copper and harm nerves.",
+   "refs": [
+    "almohanna-2019",
+    "ods-zinc-2026",
+    "ross-2011"
+   ]
+  },
+  {
+   "name": "Proprietary blends",
+   "reason": "They hide doses. In 100 pre-workouts, 44% of ingredients had no amount listed.",
+   "refs": [
+    "jagim-2019"
+   ]
+  }
+ ],
+ "qualityChecks": [
+  {
+   "check": "Protein per 100 g",
+   "how": "Divide protein per scoop by scoop weight and multiply by 100. Look for at least 60 g.",
+   "why": "Pharmacy powders averaged 29 g, sports whey 76 g.",
+   "refs": [
+    "philips-2025"
+   ]
+  },
+  {
+   "check": "Price per gram of protein",
+   "how": "Divide the price by total grams of protein in the pack.",
+   "why": "A cheap tub with little protein is dear protein.",
+   "refs": [
+    "philips-2025"
+   ]
+  },
+  {
+   "check": "Added sugar",
+   "how": "Read the label for sucrose, fructose and maltodextrin.",
+   "why": "Some pharmacy powders held sugar that the label did not mention.",
+   "refs": [
+    "philips-2025"
+   ]
+  },
+  {
+   "check": "FSSAI licence number",
+   "how": "Find it on the pack and check it on the FSSAI website.",
+   "why": "It confirms a licensed business, not a tested product.",
+   "refs": [
+    "fssai-faq-2020"
+   ]
+  },
+  {
+   "check": "Batch test report",
+   "how": "Ask the brand for a laboratory report with the same batch number.",
+   "why": "Makers hold their own test records, which are not public by default.",
+   "refs": [
+    "fssai-faq-2020",
+    "philips-2025"
+   ]
+  },
+  {
+   "check": "Certifier seal",
+   "how": "Search the batch number on the certifier website, not on the seller page.",
+   "why": "Certifiers check for banned drugs, metals and label accuracy.",
+   "refs": [
+    "jagim-2023"
+   ]
+  },
+  {
+   "check": "No secret blends",
+   "how": "Reject any label that gives a blend total without each amount.",
+   "why": "Hidden doses make caffeine and other limits impossible to track.",
+   "refs": [
+    "jagim-2019"
+   ]
+  },
+  {
+   "check": "Vitamin and mineral amounts",
+   "how": "Compare each amount with one Indian daily allowance.",
+   "why": "Indian rules do not allow more than that in a supplement.",
+   "refs": [
+    "fssai-faq-2020"
+   ]
+  },
+  {
+   "check": "Cure or hormone claims",
+   "how": "Walk away from promises to cure disease or raise testosterone.",
+   "why": "Cure claims are not allowed, and muscle products are often adulterated.",
+   "refs": [
+    "fssai-faq-2020",
+    "jagim-2023"
+   ]
+  }
+ ],
+ "recoverySystem": [
+  {
+   "id": "sleep-window",
+   "practice": "Sleep window",
+   "howMuch": "Time in bed that allows 7 to 9 hours of sleep",
+   "why": "Short sleep lowers performance and raises food intake.",
+   "evidence": "Moderate: many studies, though the death link is association only.",
+   "refs": [
+    "windred-2024",
+    "craven-2022",
+    "alkhatib-2017"
+   ]
+  },
+  {
+   "id": "regular-timing",
+   "practice": "Regular timing",
+   "howMuch": "The same wake time daily, days off included",
+   "why": "Regularity tracked death risk better than sleep length.",
+   "evidence": "Moderate: one large observational study in older adults.",
+   "refs": [
+    "windred-2024"
+   ]
+  },
+  {
+   "id": "light",
+   "practice": "Light",
+   "howMuch": "Daylight early; dim lights for the last 3 hours; dark bedroom",
+   "why": "Light sets the body clock.",
+   "evidence": "Moderate: expert consensus.",
+   "refs": [
+    "brown-2022"
+   ]
+  },
+  {
+   "id": "caffeine",
+   "practice": "Caffeine cut-off",
+   "howMuch": "Large doses in the morning only; about 100 mg at most until 4 hours before bed",
+   "why": "400 mg disturbed sleep within 12 hours.",
+   "evidence": "Moderate: one controlled trial in 23 men.",
+   "refs": [
+    "gardiner-2025a"
+   ]
+  },
+  {
+   "id": "alcohol",
+   "practice": "Alcohol",
+   "howMuch": "None is best for sleep",
+   "why": "About two drinks already cut dream sleep.",
+   "evidence": "Moderate: 27 studies pooled.",
+   "refs": [
+    "gardiner-2025b"
+   ]
+  },
+  {
+   "id": "evening-training",
+   "practice": "Evening training",
+   "howMuch": "Finish hard sessions about 4 hours before bed; later ones light",
+   "why": "Hard late sessions went with later and shorter sleep.",
+   "evidence": "Moderate: very large, but observational.",
+   "refs": [
+    "leota-2025"
+   ]
+  },
+  {
+   "id": "hydration",
+   "practice": "Hydration in heat",
+   "howMuch": "About 430 mL every 2 to 3 hours before hot sessions; sodium only beyond 1 hour",
+   "why": "Sweat loss strains the heart and lowers performance.",
+   "evidence": "Moderate: expert consensus for athletes.",
+   "refs": [
+    "racinais-2015"
+   ]
+  },
+  {
+   "id": "light-activity",
+   "practice": "Light activity",
+   "howMuch": "Easy walking or cycling on sore days",
+   "why": "It eases soreness at no cost.",
+   "evidence": "Moderate: 99 studies, few of them blinded.",
+   "refs": [
+    "dupuy-2018"
+   ]
+  },
+  {
+   "id": "deload",
+   "practice": "Deload",
+   "howMuch": "Cut sets for a week only when lifts keep falling",
+   "why": "A lasting performance drop is the one reliable warning sign.",
+   "evidence": "Low: the exact trigger and size are judgement, not trial results.",
+   "refs": [
+    "grandou-2020",
+    "saw-2016"
+   ]
+  },
+  {
+   "id": "skip",
+   "practice": "What not to bother with",
+   "howMuch": "Ice baths after lifting, stretching for soreness, BCAA powder",
+   "why": "Cold can blunt gains; stretching and BCAA add little.",
+   "evidence": "Moderate.",
+   "refs": [
+    "berjisian-2026",
+    "dupuy-2018",
+    "julea-2025"
+   ]
+  }
+ ]
+}

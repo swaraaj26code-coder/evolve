@@ -1,0 +1,50 @@
+import type { MuscleId } from "@/models/training";
+
+/** Where each muscle group is pointed at, and the camera angle that shows it best (0 front, 90 the figure's left, 180 back). */
+export const LANDMARKS: Record<MuscleId, { part: string; turn: number }> = {
+  neck: { part: "Sternocleidomastoid", turn: 35 },
+  chest: { part: "Pectoralis major, sternal head", turn: 15 },
+  "front-delts": { part: "Deltoid, anterior head", turn: 20 },
+  "side-delts": { part: "Deltoid, lateral head", turn: 60 },
+  serratus: { part: "Serratus anterior", turn: 70 },
+  biceps: { part: "Biceps brachii, long head", turn: 20 },
+  forearms: { part: "Brachioradialis", turn: 30 },
+  abs: { part: "Rectus abdominis", turn: 8 },
+  obliques: { part: "External oblique", turn: 45 },
+  "hip-flexors": { part: "Tensor fasciae latae", turn: 40 },
+  adductors: { part: "Adductor longus", turn: 355 },
+  quads: { part: "Rectus femoris", turn: 20 },
+  tibialis: { part: "Tibialis anterior", turn: 30 },
+  "upper-traps": { part: "Trapezius, upper fibres", turn: 165 },
+  "mid-traps": { part: "Trapezius, lower fibres", turn: 172 },
+  "rear-delts": { part: "Deltoid, posterior head", turn: 155 },
+  "rotator-cuff": { part: "Infraspinatus", turn: 160 },
+  lats: { part: "Latissimus dorsi", turn: 145 },
+  triceps: { part: "Triceps brachii, long head", turn: 160 },
+  erectors: { part: "Longissimus thoracis", turn: 170 },
+  "glute-med": { part: "Gluteus medius", turn: 115 },
+  glutes: { part: "Gluteus maximus", turn: 160 },
+  hamstrings: { part: "Biceps femoris, long head", turn: 165 },
+  calves: { part: "Gastrocnemius, lateral head", turn: 160 },
+};
+
+/** Points on the skeleton, as a share of the way from one joint to another, then a nudge in metres. */
+export const BONES: { name: string; from: string; to: string; at: number; by: [number, number, number]; front: boolean }[] = [
+  { name: "Skull", from: "head", to: "head", at: 0, by: [0.05, 0.11, 0.05], front: true },
+  { name: "Clavicle (collarbone)", from: "scapulaL", to: "upperarmL", at: 0.6, by: [0, 0.03, 0.02], front: true },
+  { name: "Sternum (breastbone)", from: "thorax", to: "neck", at: 0.6, by: [0, 0, 0.13], front: true },
+  { name: "Ribs", from: "thorax", to: "thorax", at: 0, by: [0.11, 0.06, 0.08], front: true },
+  { name: "Humerus", from: "upperarmL", to: "forearmL", at: 0.5, by: [0, 0, 0], front: true },
+  { name: "Radius and ulna", from: "forearmL", to: "handL", at: 0.5, by: [0, 0, 0], front: true },
+  { name: "Pelvis", from: "pelvis", to: "pelvis", at: 0, by: [0.1, 0.06, 0.05], front: true },
+  { name: "Femur (thigh bone)", from: "thighL", to: "shinL", at: 0.5, by: [0.02, 0, 0.02], front: true },
+  { name: "Patella (kneecap)", from: "shinL", to: "shinL", at: 0, by: [0, 0.01, 0.05], front: true },
+  { name: "Tibia (shin bone)", from: "shinL", to: "footL", at: 0.5, by: [0, 0, 0.02], front: true },
+  { name: "Neck vertebrae", from: "neck", to: "head", at: 0.4, by: [0, 0, -0.03], front: false },
+  { name: "Scapula (shoulder blade)", from: "upperarmL", to: "upperarmL", at: 0, by: [-0.06, -0.06, -0.06], front: false },
+  { name: "Thoracic spine", from: "thorax", to: "neck", at: 0.3, by: [0, 0, -0.07], front: false },
+  { name: "Lumbar spine", from: "pelvis", to: "thorax", at: 0.62, by: [0, 0, -0.05], front: false },
+  { name: "Sacrum", from: "pelvis", to: "pelvis", at: 0, by: [0, 0.05, -0.08], front: false },
+  { name: "Fibula", from: "shinL", to: "footL", at: 0.5, by: [0.03, 0, -0.01], front: false },
+  { name: "Heel bone", from: "footL", to: "footL", at: 0, by: [0, -0.04, -0.05], front: false },
+];

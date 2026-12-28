@@ -1,0 +1,19 @@
+{"references":151,"items":[
+{"outcome":"Confirmed","finding":"All 151 references with a PubMed number matched their record for title, first author, year and DOI.","action":"No retraction was seen. Nine papers carry correction notices that were not read. One source on sleep was added after this check."},
+{"outcome":"Corrected","finding":"The last coffee sat 30 minutes after the most iron-rich meal, against the plan's own advice.","action":"It is now an hour before lunch."},
+{"outcome":"Corrected","finding":"Dinner could be planned before a late finish and the commute were over.","action":"Travel time is now part of the schedule. Dinner is cooked ahead, and packing it for work is offered for bad reflux nights."},
+{"outcome":"Corrected","finding":"The menu held about 62 g of fibre a day, for someone with reflux.","action":"Pulses are 40% smaller and half the flour at lunch and dinner is now rice, giving about 53 g. The auditor wanted 35 to 45 g. The rest comes from vegetables and fruit, so we ask you to build up over four weeks instead of cutting those."},
+{"outcome":"Corrected","finding":"About 18 separated egg whites a week, while the whey already at home was ignored.","action":"The whites are gone. One scoop of whey goes with the afternoon snack."},
+{"outcome":"Corrected","finding":"Up to half a kilogram of curd on some days.","action":"Curd is now one bowl a day on most days."},
+{"outcome":"Corrected","finding":"Four freshly cooked meals a day will not last.","action":"Batch cooking and no-cook fallbacks were added to Nutrition."},
+{"outcome":"Corrected","finding":"Two to three repetitions in reserve was overstated for muscle size.","action":"The advice is now about two, with three while learning."},
+{"outcome":"Corrected","finding":"The sleep range was credited to a study that measured regularity.","action":"The claim was reworded and now rests on a pooled analysis of sleep duration."},
+{"outcome":"Corrected","finding":"Reflux advice lacked painful swallowing and chest pain.","action":"Both were added to the list of reasons to see a doctor."},
+{"outcome":"Corrected","finding":"The energy estimate assumed more daily movement than was measured in young Indian men with desk jobs.","action":"The multiplier fell from 1.45 to 1.40 and the target from 2,600 to 2,500 kcal."},
+{"outcome":"Made optional","finding":"Low hops and daily sunscreen do little for this goal.","action":"Both are now labelled optional."},
+{"outcome":"Kept","finding":"Challenged: about 11 whole eggs a week.","action":"Kept, because saturated fat stays under 10% of energy. Ask for a cholesterol test, as it has not been checked."},
+{"outcome":"Kept","finding":"Challenged: lifting before breakfast.","action":"Kept. It is probably easier on reflux than lifting after food. Eat a banana first if you feel flat."},
+{"outcome":"Rejected","finding":"Adding a fibre supplement, BCAA powder, ashwagandha or a testosterone booster.","action":"No need for the first and the second. Risk without a clear benefit for the others."},
+{"outcome":"Unresolved","finding":"Whether this much fibre helps or worsens reflux.","action":"No good direct study was found. Your own response decides."},
+{"outcome":"Unresolved","finding":"The Indian nutrient allowances were read from a copy of the 2020 summary, not reopened by the verifier.","action":"Treat them as estimates."}
+]}
